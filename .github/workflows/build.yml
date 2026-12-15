@@ -143,7 +143,10 @@ jobs:
                   SKIP_INSTALL: YES
           EOF
 
-          brew install xcodegen
+          curl -L https://github.com/yonaskolb/XcodeGen/releases/download/2.42.0/xcodegen.zip -o xcodegen.zip
+unzip -q xcodegen.zip
+sudo cp -r xcodegen/bin/xcodegen /usr/local/bin/
+sudo cp -r xcodegen/share/xcodegen /usr/local/share/
           cd ProjectSources
           xcodegen generate
           xcodebuild archive \
