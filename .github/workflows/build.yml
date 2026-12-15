@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-ipa:
-    runs-on: macos-15-intel
+    runs-on: macos-15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -216,4 +216,94 @@ jobs:
                       }
                   }
 
-                  let nextRefresh = calendar.date(byAdding: .hour, value: 24, to: startOfCurrentHour) ?? now
+                  let nextRefresh = calendar.date(byAdding: .hour, value: 24, to: startOfCurrentHour) ?? now.addingTimeInterval(3600 * 24)
+                  completion(Timeline(entries: entries, policy: .after(nextRefresh)))
+              }
+          }
+
+          struct HourlyWordWidgetEntryView: View {
+              var entry: Provider.Entry
+              @Environment(\.widgetFamily) var family
+
+              var body: some View {
+                  switch family {
+                  case .accessoryRectangular:
+                      VStack(alignment: .leading, spacing: 2) {
+                          Text(entry.item.word)
+                              .font(.headline)
+                              .lineLimit(1)
+                          if let meaning = entry.item.meaning, !meaning.isEmpty {
+                              Text(meaning)
+                                  .font(.caption)
+                                  .lineLimit(1)
+                          }
+                      }
+                      .containerBackground(.fill.tertiary, for: .widget)
+                  case .accessoryInline:
+                      Text("\(entry.item.word)\(entry.item.meaning.map { " - \($0)" } ?? "")")
+                          .containerBackground(.fill.tertiary, for: .widget)
+                  default:
+                      VStack(alignment: .leading, spacing: 2) {
+                          Text(entry.item.word)
+                              .font(.headline)
+                              .lineLimit(1)
+                          if let meaning = entry.item.meaning, !meaning.isEmpty {
+                              Text(meaning)
+                                  .font(.caption)
+                                  .lineLimit(1)
+                          }
+                      }
+                      .containerBackground(.fill.tertiary, for: .widget)
+                  }
+              }
+          }
+
+          struct HourlyWordWidget: Widget {
+              let kind: String = "HourlyWordWidget"
+
+              var body: some WidgetConfiguration {
+                  StaticConfiguration(kind: kind, provider: Provider()) { entry in
+                      HourlyWordWidgetEntryView(entry: entry)
+                  }
+                  .configurationDisplayName("Saatlik Kelime")
+                  .description("Her saat kilit ekranında yeni bir kelime gösterir.")
+                  .supportedFamilies([.accessoryRectangular, .accessoryInline])
+              }
+          }
+
+          @main
+          struct SaatlikKelimeWidgetBundle: WidgetBundle {
+              var body: some Widget {
+                  HourlyWordWidget()
+              }
+          }
+          EOF
+
+          curl -sL https://github.com/yonaskolb/XcodeGen/releases/download/2.42.0/xcodegen.zip -o xcodegen.zip
+          unzip -q xcodegen.zip
+          sudo cp -r xcodegen/bin/xcodegen /usr/local/bin/
+          sudo cp -r xcodegen/share/xcodegen /usr/local/share/
+
+          cd ProjectSources
+          xcodegen generate
+
+          xcodebuild archive \
+            -project SaatlikKelime.xcodeproj \
+            -scheme SaatlikKelime \
+            -sdk iphoneos \
+            -archivePath ../build/SaatlikKelime.xcarchive \
+            CODE_SIGN_ALLOWED=NO \
+            CODE_SIGN_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            SKIP_INSTALL=NO
+
+          mkdir -p ../build/ipa_payload/Payload
+          cp -R "../build/SaatlikKelime.xcarchive/Products/Applications/SaatlikKelime.app" "../build/ipa_payload/Payload/"
+          cd ../build/ipa_payload
+          zip -qry "../SaatlikKelime.ipa" Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SaatlikKelime-IPA
+          path: build/SaatlikKelime.ipa
