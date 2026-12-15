@@ -13,11 +13,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Create Xcode project with App and Lock Screen Widget extension
+      - name: Create Xcode project with App and Widget extension
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p ProjectSources/HostApp ProjectSources/WordWidget
+
+          if [ ! -f words.json ] && [ -f ProjectSources/words.json ]; then
+            cp ProjectSources/words.json words.json
+          fi
 
           cat << 'EOF' > ProjectSources/project.yml
           name: SaatlikKelime
@@ -51,6 +55,7 @@ jobs:
                 - path: WordWidget
                 - path: ../words.json
                   buildPhase: resources
+                  optional: true
               settings:
                 base:
                   PRODUCT_BUNDLE_IDENTIFIER: com.efeeoner.saatlikkelime.app.widget
@@ -123,7 +128,7 @@ jobs:
                   VStack(spacing: 12) {
                       Text("Saatlik Kelime Widget")
                           .font(.title2.bold())
-                      Text("Kilit ekranına 'Saatlik Kelime Widget' ekleyerek her saat yeni kelimeyi görebilirsin.")
+                      Text("Kilit veya ana ekrana 'Saatlik Kelime' widget'ını ekleyerek her saat yeni kelimeyi görebilirsin.")
                           .font(.body)
                           .multilineTextAlignment(.center)
                           .foregroundStyle(.secondary)
@@ -171,8 +176,23 @@ jobs:
 
           struct WordEntryItem: Decodable {
               let word: String
+              let pos: String?
               let meaning: String?
+              let meaning_tr: String?
+              let tenses: String?
               let example: String?
+
+              var resolvedMeaning: String? {
+                  if let meaning_tr, !meaning_tr.isEmpty { return meaning_tr }
+                  if let meaning, !meaning.isEmpty { return meaning }
+                  return nil
+              }
+
+              var resolvedDetail: String? {
+                  if let tenses, !tenses.isEmpty { return tenses }
+                  if let example, !example.isEmpty { return example }
+                  return nil
+              }
           }
 
           struct HourlyWordEntry: TimelineEntry {
@@ -182,14 +202,31 @@ jobs:
 
           struct WordLoader {
               static func loadWords() -> [WordEntryItem] {
-                  guard let url = Bundle.main.url(forResource: "words", withExtension: "json"),
-                        let data = try? Data(contentsOf: url),
-                        let decoded = try? JSONDecoder().decode([WordEntryItem].self, from: data),
-                        !decoded.isEmpty else {
-                      return [WordEntryItem(word: "Resilience", meaning: "Dayanıklılık", example: nil)]
+                  let bundles: [Bundle] = [
+                      Bundle(for: BundleAnchor.self),
+                      .main
+                  ]
+                  for bundle in bundles {
+                      if let url = bundle.url(forResource: "words", withExtension: "json"),
+                         let data = try? Data(contentsOf: url),
+                         let decoded = try? JSONDecoder().decode([WordEntryItem].self, from: data),
+                         !decoded.isEmpty {
+                          return decoded
+                      }
                   }
-                  return decoded
+                  return [
+                      WordEntryItem(
+                          word: "confirm",
+                          pos: "v.",
+                          meaning: "onaylamak, doğrulamak",
+                          meaning_tr: "onaylamak, doğrulamak",
+                          tenses: "Present: confirms / Past: confirmed / Future: will confirm",
+                          example: nil
+                      )
+                  ]
               }
+
+              private final class BundleAnchor {}
           }
 
           struct Provider: TimelineProvider {
@@ -223,37 +260,133 @@ jobs:
 
           struct HourlyWordWidgetEntryView: View {
               var entry: Provider.Entry
-              @Environment(\.widgetFamily) var family
+              @Environment(\.widgetFamily) private var family
+              @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
+              private var baseScale: CGFloat {
+                  dynamicTypeSize.isAccessibilitySize ? 0.65 : 0.72
+              }
 
               var body: some View {
                   switch family {
-                  case .accessoryRectangular:
-                      VStack(alignment: .leading, spacing: 2) {
-                          Text(entry.item.word)
-                              .font(.headline)
-                              .lineLimit(1)
-                          if let meaning = entry.item.meaning, !meaning.isEmpty {
-                              Text(meaning)
-                                  .font(.caption)
-                                  .lineLimit(1)
-                          }
-                      }
-                      .containerBackground(.fill.tertiary, for: .widget)
+                  case .systemSmall, .systemMedium:
+                      homeScreenLayout
                   case .accessoryInline:
-                      Text("\(entry.item.word)\(entry.item.meaning.map { " - \($0)" } ?? "")")
-                          .containerBackground(.fill.tertiary, for: .widget)
+                      inlineLayout
                   default:
-                      VStack(alignment: .leading, spacing: 2) {
+                      rectangularLayout
+                  }
+              }
+
+              private var inlineLayout: some View {
+                  let text = entry.item.resolvedMeaning.map { "\(entry.item.word) - \($0)" } ?? entry.item.word
+                  return Text(text)
+                      .lineLimit(1)
+                      .minimumScaleFactor(0.75)
+              }
+
+              private var homeScreenLayout: some View {
+                  VStack(alignment: .leading, spacing: 6) {
+                      HStack(alignment: .firstTextBaseline, spacing: 6) {
                           Text(entry.item.word)
-                              .font(.headline)
+                              .font(.title3.weight(.bold))
                               .lineLimit(1)
-                          if let meaning = entry.item.meaning, !meaning.isEmpty {
-                              Text(meaning)
+                              .minimumScaleFactor(0.75)
+
+                          if let pos = entry.item.pos, !pos.isEmpty {
+                              Text(pos)
                                   .font(.caption)
+                                  .foregroundStyle(.secondary)
                                   .lineLimit(1)
+                                  .fixedSize(horizontal: true, vertical: false)
                           }
                       }
-                      .containerBackground(.fill.tertiary, for: .widget)
+
+                      if let meaning = entry.item.resolvedMeaning {
+                          Text(meaning)
+                              .font(.subheadline.weight(.medium))
+                              .lineLimit(2)
+                              .minimumScaleFactor(baseScale)
+                      }
+
+                      if let detail = entry.item.resolvedDetail {
+                          Divider()
+                          Text(detail)
+                              .font(.caption)
+                              .foregroundStyle(.secondary)
+                              .lineLimit(family == .systemMedium ? 2 : 3)
+                              .minimumScaleFactor(baseScale)
+                      }
+                  }
+                  .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+              }
+
+              private var rectangularLayout: some View {
+                  ViewThatFits(in: .vertical) {
+                      VStack(alignment: .leading, spacing: 1.5) {
+                          headerRow
+                          if let meaning = entry.item.resolvedMeaning {
+                              Text(meaning)
+                                  .font(.caption.weight(.medium))
+                                  .lineLimit(1)
+                                  .minimumScaleFactor(baseScale)
+                          }
+                          if let detail = entry.item.resolvedDetail {
+                              Text(detail)
+                                  .font(.system(size: 10))
+                                  .foregroundStyle(.secondary)
+                                  .lineLimit(1)
+                                  .minimumScaleFactor(0.65)
+                          }
+                      }
+                      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+
+                      VStack(alignment: .leading, spacing: 2) {
+                          headerRow
+                          if let meaning = entry.item.resolvedMeaning {
+                              Text(meaning)
+                                  .font(.caption.weight(.medium))
+                                  .lineLimit(1)
+                                  .minimumScaleFactor(baseScale)
+                          }
+                          if let detail = entry.item.resolvedDetail {
+                              Text(detail)
+                                  .font(.system(size: 9))
+                                  .foregroundStyle(.secondary)
+                                  .lineLimit(1)
+                                  .minimumScaleFactor(0.6)
+                          }
+                      }
+                      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+
+                      VStack(alignment: .leading, spacing: 2) {
+                          headerRow
+                          if let meaning = entry.item.resolvedMeaning {
+                              Text(meaning)
+                                  .font(.caption)
+                                  .lineLimit(2)
+                                  .minimumScaleFactor(baseScale)
+                          }
+                      }
+                      .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                  }
+              }
+
+              private var headerRow: some View {
+                  HStack(alignment: .firstTextBaseline, spacing: 4) {
+                      Text(entry.item.word)
+                          .font(.headline.weight(.bold))
+                          .lineLimit(1)
+                          .minimumScaleFactor(0.75)
+
+                      if let pos = entry.item.pos, !pos.isEmpty {
+                          Text(pos)
+                              .font(.caption2)
+                              .foregroundStyle(.secondary)
+                              .lineLimit(1)
+                              .minimumScaleFactor(0.75)
+                              .fixedSize(horizontal: true, vertical: false)
+                      }
                   }
               }
           }
@@ -264,10 +397,11 @@ jobs:
               var body: some WidgetConfiguration {
                   StaticConfiguration(kind: kind, provider: Provider()) { entry in
                       HourlyWordWidgetEntryView(entry: entry)
+                          .containerBackground(.fill.tertiary, for: .widget)
                   }
                   .configurationDisplayName("Saatlik Kelime")
-                  .description("Her saat kilit ekranında yeni bir kelime gösterir.")
-                  .supportedFamilies([.accessoryRectangular, .accessoryInline])
+                  .description("Kilit ve ana ekranda her saat başı yeni bir kelime gösterir.")
+                  .supportedFamilies([.accessoryRectangular, .accessoryInline, .systemSmall, .systemMedium])
               }
           }
 
