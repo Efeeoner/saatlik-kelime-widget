@@ -26,7 +26,8 @@ struct Provider: TimelineProvider {
     ]
 
     func placeholder(in context: Context) -> WordEntry {
-        WordEntry(date: Date(), item: loadWords().first ?? fallbackWords[0])
+        let words = loadWords()
+        return WordEntry(date: Date(), item: words.first ?? fallbackWords[0])
     }
 
     func getSnapshot(in context: Context, completion: @escaping (WordEntry) -> Void) {
@@ -39,7 +40,6 @@ struct Provider: TimelineProvider {
         let calendar = Calendar.current
         let now = Date()
 
-        // Bulunduğumuz saatin başlangıcını al ve önümüzdeki 24 saat için her saat başı bir kayıt üret
         let startOfHour = calendar.date(bySetting: .minute, value: 0, of: now)
             .flatMap { calendar.date(bySetting: .second, value: 0, of: $0) } ?? now
 
@@ -57,8 +57,9 @@ struct Provider: TimelineProvider {
     }
 
     private func loadWords() -> [WordItem] {
-        guard let url = Bundle.main.url(forResource: "words", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
+        let url = Bundle.main.url(forResource: "words", withExtension: "json")
+        guard let resolvedURL = url,
+              let data = try? Data(contentsOf: resolvedURL),
               let decoded = try? JSONDecoder().decode([WordItem].self, from: data),
               !decoded.isEmpty else {
             return fallbackWords
@@ -69,30 +70,107 @@ struct Provider: TimelineProvider {
 
 struct LockScreenWordView: View {
     var entry: Provider.Entry
+    @Environment(\.widgetFamily) private var family
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
+    private var baseScale: CGFloat {
+        dynamicTypeSize.isAccessibilitySize ? 0.65 : 0.72
+    }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 2) {
-            HStack(alignment: .firstTextBaseline, spacing: 5) {
+        switch family {
+        case .systemSmall, .systemMedium:
+            homeScreenLayout
+        default:
+            rectangularLayout
+        }
+    }
+
+    private var homeScreenLayout: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text(entry.item.word)
-                    .font(.headline)
-                    .fontWeight(.bold)
-                    .lineLimit(2)
+                    .font(.title3.weight(.bold))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
 
                 Text(entry.item.pos)
-                    .font(.caption2)
+                    .font(.caption)
                     .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: true, vertical: false)
             }
 
             Text(entry.item.meaning_tr)
-                .font(.caption)
+                .font(.subheadline.weight(.medium))
                 .lineLimit(2)
+                .minimumScaleFactor(0.75)
+
+            Divider()
 
             Text(entry.item.tenses)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .lineLimit(family == .systemMedium ? 2 : 3)
+                .minimumScaleFactor(0.7)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+    }
+
+    private var rectangularLayout: some View {
+        ViewThatFits(in: .vertical) {
+            VStack(alignment: .leading, spacing: 1.5) {
+                headerRow
+                Text(entry.item.meaning_tr)
+                    .font(.caption.weight(.medium))
+                    .lineLimit(1)
+                    .minimumScaleFactor(baseScale)
+                Text(entry.item.tenses)
+                    .font(.system(size: 10))
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.65)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+
+            VStack(alignment: .leading, spacing: 2) {
+                headerRow
+                Text(entry.item.meaning_tr)
+                    .font(.caption.weight(.medium))
+                    .lineLimit(1)
+                    .minimumScaleFactor(baseScale)
+                Text(entry.item.tenses)
+                    .font(.system(size: 9))
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+
+            VStack(alignment: .leading, spacing: 2) {
+                headerRow
+                Text(entry.item.meaning_tr)
+                    .font(.caption)
+                    .lineLimit(2)
+                    .minimumScaleFactor(baseScale)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        }
+    }
+
+    private var headerRow: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 4) {
+            Text(entry.item.word)
+                .font(.headline.weight(.bold))
+                .lineLimit(1)
+                .minimumScaleFactor(0.75)
+
+            Text(entry.item.pos)
                 .font(.caption2)
                 .foregroundStyle(.secondary)
-                .lineLimit(3)
+                .lineLimit(1)
+                .minimumScaleFactor(0.75)
+                .fixedSize(horizontal: true, vertical: false)
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
     }
 }
 
@@ -106,7 +184,7 @@ struct HourlyWordWidget: Widget {
                 .containerBackground(.fill.tertiary, for: .widget)
         }
         .configurationDisplayName("Saatlik Kelime")
-        .description("Kilit ekranında her saat başı yeni bir İngilizce kelime gösterir.")
-        .supportedFamilies([.accessoryRectangular])
+        .description("Kilit ve ana ekranda her saat başı yeni bir İngilizce kelime gösterir.")
+        .supportedFamilies([.accessoryRectangular, .systemSmall, .systemMedium])
     }
 }
