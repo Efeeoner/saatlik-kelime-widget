@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "pos": "v.",
+    "word": "confirm",
+    "meaning_tr": "onaylamak, doğrulamak",
+    "tenses": "Present: confirms / Past: confirmed / Future: will confirm"
+  },
+  {
+    "id": 2,
+    "pos": "n.",
+    "word": "delay",
+    "meaning_tr": "gecikme, erteleme",
+    "tenses": "Present: is a delay / Past: was a delay / Future: will be a delay"
+  },
+  {
+    "id": 3,
+    "pos": "adj.",
+    "word": "reliable",
+    "meaning_tr": "güvenilir",
+    "tenses": "Present: is reliable / Past: was reliable / Future: will be reliable"
+  },
+  {
+    "id": 4,
+    "pos": "v.",
+    "word": "improve",
+    "meaning_tr": "geliştirmek, iyileştirmek",
+    "tenses": "Present: improves / Past: improved / Future: will improve"
+  },
+  {
+    "id": 5,
+    "pos": "n.",
+    "word": "issue",
+    "meaning_tr": "sorun, konu, mesele",
+    "tenses": "Present: is an issue / Past: was an issue / Future: will be an issue"
+  },
+  {
+    "id": 6,
+    "pos": "adj.",
+    "word": "urgent",
+    "meaning_tr": "acil",
+    "tenses": "Present: is urgent / Past: was urgent / Future: will be urgent"
+  },
+  {
+    "id": 7,
+    "pos": "v.",
+    "word": "evaluate",
+    "meaning_tr": "değerlendirmek, ölçmek",
+    "tenses": "Present: evaluates / Past: evaluated / Future: will evaluate"
+  },
+  {
+    "id": 8,
+    "pos": "v.",
+    "word": "prevent",
+    "meaning_tr": "önlemek, engellemek",
+    "tenses": "Present: prevents / Past: prevented / Future: will prevent"
+  }
+]
