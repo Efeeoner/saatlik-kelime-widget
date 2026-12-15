@@ -1,0 +1,167 @@
+name: Build iOS Hourly Word Widget IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-ipa:
+    runs-on: macos-14
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create Xcode project with App and Lock Screen Widget extension
+        run: |
+          mkdir -p ProjectSources/HostApp ProjectSources/WordWidget
+
+          cat << 'EOF' > ProjectSources/HostApp/ContentView.swift
+          import SwiftUI
+
+          struct ContentView: View {
+              var body: some View {
+                  VStack(spacing: 12) {
+                      Image(systemName: "clock.badge.checkmark")
+                          .font(.largeTitle)
+                      Text("Saatlik Kelime Widget")
+                          .font(.title2).bold()
+                      Text("Kilit Ekranina widget eklemek icin Kilit Ekranina basili tutup Ozellestir secenegine dokunun.")
+                          .font(.subheadline)
+                          .multilineTextAlignment(.center)
+                          .foregroundStyle(.secondary)
+                          .padding(.horizontal)
+                  }
+              }
+          }
+          EOF
+
+          cat << 'EOF' > ProjectSources/HostApp/HostApp.swift
+          import SwiftUI
+
+          @main
+          struct HostApp: App {
+              var body: some Scene {
+                  WindowGroup {
+                      ContentView()
+                  }
+              }
+          }
+          EOF
+
+          cat << 'EOF' > ProjectSources/HostApp/Info.plist
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+              <key>CFBundleDisplayName</key>
+              <string>Saatlik Kelime</string>
+              <key>CFBundleIdentifier</key>
+              <string>com.local.saatlikkelime.app</string>
+              <key>CFBundleName</key>
+              <string>SaatlikKelime</string>
+              <key>CFBundlePackageType</key>
+              <string>APPL</string>
+              <key>CFBundleShortVersionString</key>
+              <string>1.0</string>
+              <key>CFBundleVersion</key>
+              <string>1</string>
+              <key>UILaunchScreen</key>
+              <dict/>
+          </dict>
+          </plist>
+          EOF
+
+          cp HourlyWordWidget.swift ProjectSources/WordWidget/HourlyWordWidget.swift
+          cp words.json ProjectSources/WordWidget/words.json
+
+          cat << 'EOF' > ProjectSources/WordWidget/Info.plist
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+              <key>CFBundleDisplayName</key>
+              <string>SaatlikKelimeWidget</string>
+              <key>CFBundleIdentifier</key>
+              <string>com.local.saatlikkelime.app.widget</string>
+              <key>CFBundleName</key>
+              <string>SaatlikKelimeWidget</string>
+              <key>CFBundlePackageType</key>
+              <string>XPC!</string>
+              <key>CFBundleShortVersionString</key>
+              <string>1.0</string>
+              <key>CFBundleVersion</key>
+              <string>1</string>
+              <key>NSExtension</key>
+              <dict>
+                  <key>NSExtensionPointIdentifier</key>
+                  <string>com.apple.widgetkit-extension</string>
+              </dict>
+          </dict>
+          </plist>
+          EOF
+
+          cat << 'EOF' > ProjectSources/project.yml
+          name: SaatlikKelime
+          options:
+            bundleIdPrefix: com.local.saatlikkelime
+            deploymentTarget:
+              iOS: "17.0"
+          targets:
+            SaatlikKelime:
+              type: application
+              platform: iOS
+              sources:
+                - path: HostApp
+              info:
+                path: HostApp/Info.plist
+              settings:
+                base:
+                  PRODUCT_BUNDLE_IDENTIFIER: com.local.saatlikkelime.app
+                  CODE_SIGN_STYLE: Manual
+                  CODE_SIGNING_ALLOWED: NO
+                  CODE_SIGNING_REQUIRED: NO
+              dependencies:
+                - target: SaatlikKelimeWidget
+                  embed: true
+            SaatlikKelimeWidget:
+              type: app-extension
+              platform: iOS
+              sources:
+                - path: WordWidget
+                  excludes:
+                    - "**/Info.plist"
+              info:
+                path: WordWidget/Info.plist
+              settings:
+                base:
+                  PRODUCT_BUNDLE_IDENTIFIER: com.local.saatlikkelime.app.widget
+                  CODE_SIGN_STYLE: Manual
+                  CODE_SIGNING_ALLOWED: NO
+                  CODE_SIGNING_REQUIRED: NO
+                  SKIP_INSTALL: YES
+          EOF
+
+          brew install xcodegen
+          cd ProjectSources
+          xcodegen generate
+          xcodebuild archive \
+            -project SaatlikKelime.xcodeproj \
+            -scheme SaatlikKelime \
+            -sdk iphoneos \
+            -archivePath ../build/SaatlikKelime.xcarchive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+          mkdir -p ../build/ipa_payload/Payload
+          cp -R ../build/SaatlikKelime.xcarchive/Products/Applications/SaatlikKelime.app ../build/ipa_payload/Payload/
+          cd ../build/ipa_payload
+          zip -qry ../SaatlikKelime.ipa Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SaatlikKelime-IPA
+          path: build/SaatlikKelime.ipa
