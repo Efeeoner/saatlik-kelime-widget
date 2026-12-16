@@ -3,6 +3,7 @@ import SwiftUI
 
 struct WordItem: Codable, Identifiable {
     let id: Int
+    let level: Int?
     let pos: String
     let word: String
     let meaning_tr: String
@@ -15,15 +16,23 @@ struct WordEntry: TimelineEntry {
 }
 
 struct Provider: TimelineProvider {
+    private let selectedLevelKey = "selected_level_v1"
+
     private let fallbackWords: [WordItem] = [
         WordItem(
             id: 1,
+            level: 1,
             pos: "v.",
             word: "confirm",
             meaning_tr: "onaylamak, doğrulamak",
             tenses: "Present: confirms / Past: confirmed / Future: will confirm"
         )
     ]
+
+    private var selectedLevel: Int {
+        let stored = UserDefaults.standard.integer(forKey: selectedLevelKey)
+        return (1...5).contains(stored) ? stored : 1
+    }
 
     func placeholder(in context: Context) -> WordEntry {
         let words = loadWords()
@@ -45,10 +54,12 @@ struct Provider: TimelineProvider {
 
         var entries: [WordEntry] = []
         let totalHours = calendar.component(.hour, from: startOfHour)
+        let dayOfYear = calendar.ordinality(of: .day, in: .year, from: startOfHour) ?? 1
+        let baseOffset = dayOfYear * 24 + totalHours
 
         for offset in 0..<24 {
             guard let entryDate = calendar.date(byAdding: .hour, value: offset, to: startOfHour) else { continue }
-            let wordIndex = (totalHours + offset) % words.count
+            let wordIndex = (baseOffset + offset) % words.count
             entries.append(WordEntry(date: entryDate, item: words[wordIndex]))
         }
 
@@ -61,15 +72,24 @@ struct Provider: TimelineProvider {
             Bundle(for: BundleAnchor.self),
             .main
         ]
+        var decodedAll: [WordItem] = []
+
         for bundle in bundles {
             if let url = bundle.url(forResource: "words", withExtension: "json"),
                let data = try? Data(contentsOf: url),
                let decoded = try? JSONDecoder().decode([WordItem].self, from: data),
                !decoded.isEmpty {
-                return decoded
+                decodedAll = decoded
+                break
             }
         }
-        return fallbackWords
+
+        guard !decodedAll.isEmpty else {
+            return fallbackWords
+        }
+
+        let levelWords = decodedAll.filter { ($0.level ?? 1) == selectedLevel }
+        return levelWords.isEmpty ? decodedAll : levelWords
     }
 
     private final class BundleAnchor {}
@@ -207,7 +227,7 @@ struct HourlyWordWidget: Widget {
                 .containerBackground(.fill.tertiary, for: .widget)
         }
         .configurationDisplayName("Saatlik Kelime")
-        .description("Kilit ve ana ekranda her saat başı yeni bir İngilizce kelime gösterir.")
+        .description("Kilit ve ana ekranda her saat başı seçili seviyedeki kelimeyi gösterir.")
         .supportedFamilies([.accessoryRectangular, .systemSmall, .systemMedium])
     }
 }
