@@ -1,6 +1,7 @@
 [
   {
     "id": 1,
+    "level": 1,
     "pos": "v.",
     "word": "confirm",
     "meaning_tr": "onaylamak, doğrulamak",
@@ -8,6 +9,7 @@
   },
   {
     "id": 2,
+    "level": 1,
     "pos": "n.",
     "word": "delay",
     "meaning_tr": "gecikme, erteleme",
@@ -15,6 +17,7 @@
   },
   {
     "id": 3,
+    "level": 1,
     "pos": "adj.",
     "word": "reliable",
     "meaning_tr": "güvenilir",
@@ -22,6 +25,7 @@
   },
   {
     "id": 4,
+    "level": 1,
     "pos": "v.",
     "word": "improve",
     "meaning_tr": "geliştirmek, iyileştirmek",
@@ -29,6 +33,7 @@
   },
   {
     "id": 5,
+    "level": 1,
     "pos": "n.",
     "word": "issue",
     "meaning_tr": "sorun, konu, mesele",
@@ -36,6 +41,7 @@
   },
   {
     "id": 6,
+    "level": 1,
     "pos": "adj.",
     "word": "urgent",
     "meaning_tr": "acil",
@@ -43,6 +49,7 @@
   },
   {
     "id": 7,
+    "level": 1,
     "pos": "v.",
     "word": "evaluate",
     "meaning_tr": "değerlendirmek, ölçmek",
@@ -50,9 +57,3946 @@
   },
   {
     "id": 8,
+    "level": 1,
     "pos": "v.",
     "word": "prevent",
     "meaning_tr": "önlemek, engellemek",
     "tenses": "Present: prevents / Past: prevented / Future: will prevent"
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "pos": "v.",
+    "word": "require",
+    "meaning_tr": "gerektirmek, istemek",
+    "tenses": "Present: requires / Past: required / Future: will require"
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "pos": "v.",
+    "word": "reduce",
+    "meaning_tr": "azaltmak, düşürmek",
+    "tenses": "Present: reduces / Past: reduced / Future: will reduce"
+  },
+  {
+    "id": 11,
+    "level": 1,
+    "pos": "v.",
+    "word": "increase",
+    "meaning_tr": "artırmak, yükselmek",
+    "tenses": "Present: increases / Past: increased / Future: will increase"
+  },
+  {
+    "id": 12,
+    "level": 1,
+    "pos": "adj.",
+    "word": "accurate",
+    "meaning_tr": "doğru, hatasız, kesin",
+    "tenses": "Present: is accurate / Past: was accurate / Future: will be accurate"
+  },
+  {
+    "id": 13,
+    "level": 1,
+    "pos": "v.",
+    "word": "detect",
+    "meaning_tr": "tespit etmek, fark etmek",
+    "tenses": "Present: detects / Past: detected / Future: will detect"
+  },
+  {
+    "id": 14,
+    "level": 1,
+    "pos": "v.",
+    "word": "adjust",
+    "meaning_tr": "ayarlamak, uyarlamak",
+    "tenses": "Present: adjusts / Past: adjusted / Future: will adjust"
+  },
+  {
+    "id": 15,
+    "level": 1,
+    "pos": "n.",
+    "word": "schedule",
+    "meaning_tr": "plan, takvim, program",
+    "tenses": "Present: is on schedule / Past: was on schedule / Future: will be on schedule"
+  },
+  {
+    "id": 16,
+    "level": 1,
+    "pos": "v.",
+    "word": "maintain",
+    "meaning_tr": "sürdürmek, korumak",
+    "tenses": "Present: maintains / Past: maintained / Future: will maintain"
+  },
+  {
+    "id": 17,
+    "level": 1,
+    "pos": "adj.",
+    "word": "essential",
+    "meaning_tr": "gerekli, temel, şart",
+    "tenses": "Present: is essential / Past: was essential / Future: will be essential"
+  },
+  {
+    "id": 18,
+    "level": 1,
+    "pos": "v.",
+    "word": "resolve",
+    "meaning_tr": "çözmek, karara bağlamak",
+    "tenses": "Present: resolves / Past: resolved / Future: will resolve"
+  },
+  {
+    "id": 19,
+    "level": 1,
+    "pos": "n.",
+    "word": "decision",
+    "meaning_tr": "karar",
+    "tenses": "Present: is a decision / Past: was a decision / Future: will be a decision"
+  },
+  {
+    "id": 20,
+    "level": 1,
+    "pos": "v.",
+    "word": "provide",
+    "meaning_tr": "sağlamak, sunmak",
+    "tenses": "Present: provides / Past: provided / Future: will provide"
+  },
+  {
+    "id": 21,
+    "level": 1,
+    "pos": "v.",
+    "word": "compare",
+    "meaning_tr": "karşılaştırmak",
+    "tenses": "Present: compares / Past: compared / Future: will compare"
+  },
+  {
+    "id": 22,
+    "level": 1,
+    "pos": "n.",
+    "word": "result",
+    "meaning_tr": "sonuç",
+    "tenses": "Present: is a result / Past: was a result / Future: will be a result"
+  },
+  {
+    "id": 23,
+    "level": 1,
+    "pos": "v.",
+    "word": "deliver",
+    "meaning_tr": "teslim etmek, ulaştırmak",
+    "tenses": "Present: delivers / Past: delivered / Future: will deliver"
+  },
+  {
+    "id": 24,
+    "level": 1,
+    "pos": "v.",
+    "word": "accept",
+    "meaning_tr": "kabul etmek",
+    "tenses": "Present: accepts / Past: accepted / Future: will accept"
+  },
+  {
+    "id": 25,
+    "level": 1,
+    "pos": "v.",
+    "word": "reject",
+    "meaning_tr": "reddetmek, geri çevirmek",
+    "tenses": "Present: rejects / Past: rejected / Future: will reject"
+  },
+  {
+    "id": 26,
+    "level": 1,
+    "pos": "v.",
+    "word": "prepare",
+    "meaning_tr": "hazırlamak, hazırlanmak",
+    "tenses": "Present: prepares / Past: prepared / Future: will prepare"
+  },
+  {
+    "id": 27,
+    "level": 1,
+    "pos": "n.",
+    "word": "mistake",
+    "meaning_tr": "hata, yanlışlık",
+    "tenses": "Present: is a mistake / Past: was a mistake / Future: will be a mistake"
+  },
+  {
+    "id": 28,
+    "level": 1,
+    "pos": "v.",
+    "word": "avoid",
+    "meaning_tr": "kaçınmak, önlemek",
+    "tenses": "Present: avoids / Past: avoided / Future: will avoid"
+  },
+  {
+    "id": 29,
+    "level": 1,
+    "pos": "adj.",
+    "word": "available",
+    "meaning_tr": "mevcut, müsait, ulaşılabilir",
+    "tenses": "Present: is available / Past: was available / Future: will be available"
+  },
+  {
+    "id": 30,
+    "level": 1,
+    "pos": "v.",
+    "word": "support",
+    "meaning_tr": "desteklemek",
+    "tenses": "Present: supports / Past: supported / Future: will support"
+  },
+  {
+    "id": 31,
+    "level": 1,
+    "pos": "n.",
+    "word": "purpose",
+    "meaning_tr": "amaç, gaye",
+    "tenses": "Present: is the purpose / Past: was the purpose / Future: will be the purpose"
+  },
+  {
+    "id": 32,
+    "level": 1,
+    "pos": "v.",
+    "word": "explain",
+    "meaning_tr": "açıklamak, anlatmak",
+    "tenses": "Present: explains / Past: explained / Future: will explain"
+  },
+  {
+    "id": 33,
+    "level": 1,
+    "pos": "adj.",
+    "word": "clear",
+    "meaning_tr": "açık, net, anlaşılır",
+    "tenses": "Present: is clear / Past: was clear / Future: will be clear"
+  },
+  {
+    "id": 34,
+    "level": 1,
+    "pos": "v.",
+    "word": "notify",
+    "meaning_tr": "bildirmek, haber vermek",
+    "tenses": "Present: notifies / Past: notified / Future: will notify"
+  },
+  {
+    "id": 35,
+    "level": 1,
+    "pos": "n.",
+    "word": "reason",
+    "meaning_tr": "sebep, neden",
+    "tenses": "Present: is a reason / Past: was a reason / Future: will be a reason"
+  },
+  {
+    "id": 36,
+    "level": 1,
+    "pos": "v.",
+    "word": "replace",
+    "meaning_tr": "değiştirmek, yerine koymak",
+    "tenses": "Present: replaces / Past: replaced / Future: will replace"
+  },
+  {
+    "id": 37,
+    "level": 1,
+    "pos": "adj.",
+    "word": "similar",
+    "meaning_tr": "benzer",
+    "tenses": "Present: is similar / Past: was similar / Future: will be similar"
+  },
+  {
+    "id": 38,
+    "level": 1,
+    "pos": "v.",
+    "word": "connect",
+    "meaning_tr": "bağlamak, bağlanmak",
+    "tenses": "Present: connects / Past: connected / Future: will connect"
+  },
+  {
+    "id": 39,
+    "level": 1,
+    "pos": "n.",
+    "word": "effort",
+    "meaning_tr": "çaba, gayret",
+    "tenses": "Present: takes effort / Past: took effort / Future: will take effort"
+  },
+  {
+    "id": 40,
+    "level": 1,
+    "pos": "v.",
+    "word": "focus",
+    "meaning_tr": "odaklanmak",
+    "tenses": "Present: focuses / Past: focused / Future: will focus"
+  },
+  {
+    "id": 41,
+    "level": 1,
+    "pos": "adj.",
+    "word": "safe",
+    "meaning_tr": "güvenli, emniyetli",
+    "tenses": "Present: is safe / Past: was safe / Future: will be safe"
+  },
+  {
+    "id": 42,
+    "level": 1,
+    "pos": "v.",
+    "word": "record",
+    "meaning_tr": "kaydetmek, kayıt altına almak",
+    "tenses": "Present: records / Past: recorded / Future: will record"
+  },
+  {
+    "id": 43,
+    "level": 1,
+    "pos": "n.",
+    "word": "progress",
+    "meaning_tr": "ilerleme, gelişim",
+    "tenses": "Present: shows progress / Past: showed progress / Future: will show progress"
+  },
+  {
+    "id": 44,
+    "level": 1,
+    "pos": "v.",
+    "word": "complete",
+    "meaning_tr": "tamamlamak, bitirmek",
+    "tenses": "Present: completes / Past: completed / Future: will complete"
+  },
+  {
+    "id": 45,
+    "level": 1,
+    "pos": "adj.",
+    "word": "necessary",
+    "meaning_tr": "gerekli, zorunlu",
+    "tenses": "Present: is necessary / Past: was necessary / Future: will be necessary"
+  },
+  {
+    "id": 46,
+    "level": 1,
+    "pos": "v.",
+    "word": "follow",
+    "meaning_tr": "takip etmek, uymak",
+    "tenses": "Present: follows / Past: followed / Future: will follow"
+  },
+  {
+    "id": 47,
+    "level": 1,
+    "pos": "n.",
+    "word": "chance",
+    "meaning_tr": "şans, fırsat, ihtimal",
+    "tenses": "Present: is a chance / Past: was a chance / Future: will be a chance"
+  },
+  {
+    "id": 48,
+    "level": 1,
+    "pos": "v.",
+    "word": "depend",
+    "meaning_tr": "bağlı olmak, güvenmek",
+    "tenses": "Present: depends / Past: depended / Future: will depend"
+  },
+  {
+    "id": 49,
+    "level": 1,
+    "pos": "adj.",
+    "word": "common",
+    "meaning_tr": "yaygın, ortak, sıradan",
+    "tenses": "Present: is common / Past: was common / Future: will be common"
+  },
+  {
+    "id": 50,
+    "level": 1,
+    "pos": "v.",
+    "word": "choose",
+    "meaning_tr": "seçmek, tercih etmek",
+    "tenses": "Present: chooses / Past: chose / Future: will choose"
+  },
+  {
+    "id": 51,
+    "level": 1,
+    "pos": "n.",
+    "word": "choice",
+    "meaning_tr": "seçim, tercih",
+    "tenses": "Present: is a choice / Past: was a choice / Future: will be a choice"
+  },
+  {
+    "id": 52,
+    "level": 1,
+    "pos": "v.",
+    "word": "manage",
+    "meaning_tr": "yönetmek, başarmak",
+    "tenses": "Present: manages / Past: managed / Future: will manage"
+  },
+  {
+    "id": 53,
+    "level": 1,
+    "pos": "adj.",
+    "word": "ready",
+    "meaning_tr": "hazır",
+    "tenses": "Present: is ready / Past: was ready / Future: will be ready"
+  },
+  {
+    "id": 54,
+    "level": 1,
+    "pos": "v.",
+    "word": "suggest",
+    "meaning_tr": "önermek, tavsiye etmek",
+    "tenses": "Present: suggests / Past: suggested / Future: will suggest"
+  },
+  {
+    "id": 55,
+    "level": 1,
+    "pos": "n.",
+    "word": "advice",
+    "meaning_tr": "tavsiye, öğüt",
+    "tenses": "Present: helps with advice / Past: helped with advice / Future: will help with advice"
+  },
+  {
+    "id": 56,
+    "level": 1,
+    "pos": "v.",
+    "word": "allow",
+    "meaning_tr": "izin vermek, olanak tanımak",
+    "tenses": "Present: allows / Past: allowed / Future: will allow"
+  },
+  {
+    "id": 57,
+    "level": 1,
+    "pos": "adj.",
+    "word": "possible",
+    "meaning_tr": "mümkün, olası",
+    "tenses": "Present: is possible / Past: was possible / Future: will be possible"
+  },
+  {
+    "id": 58,
+    "level": 1,
+    "pos": "v.",
+    "word": "notice",
+    "meaning_tr": "fark etmek, dikkat çekmek",
+    "tenses": "Present: notices / Past: noticed / Future: will notice"
+  },
+  {
+    "id": 59,
+    "level": 1,
+    "pos": "n.",
+    "word": "detail",
+    "meaning_tr": "ayrıntı, detay",
+    "tenses": "Present: is a detail / Past: was a detail / Future: will be a detail"
+  },
+  {
+    "id": 60,
+    "level": 1,
+    "pos": "v.",
+    "word": "collect",
+    "meaning_tr": "toplamak, biriktirmek",
+    "tenses": "Present: collects / Past: collected / Future: will collect"
+  },
+  {
+    "id": 61,
+    "level": 1,
+    "pos": "adj.",
+    "word": "useful",
+    "meaning_tr": "faydalı, işe yarar",
+    "tenses": "Present: is useful / Past: was useful / Future: will be useful"
+  },
+  {
+    "id": 62,
+    "level": 1,
+    "pos": "v.",
+    "word": "share",
+    "meaning_tr": "paylaşmak",
+    "tenses": "Present: shares / Past: shared / Future: will share"
+  },
+  {
+    "id": 63,
+    "level": 1,
+    "pos": "n.",
+    "word": "goal",
+    "meaning_tr": "hedef, amaç",
+    "tenses": "Present: is a goal / Past: was a goal / Future: will be a goal"
+  },
+  {
+    "id": 64,
+    "level": 1,
+    "pos": "v.",
+    "word": "reach",
+    "meaning_tr": "ulaşmak, varmak",
+    "tenses": "Present: reaches / Past: reached / Future: will reach"
+  },
+  {
+    "id": 65,
+    "level": 1,
+    "pos": "adj.",
+    "word": "simple",
+    "meaning_tr": "basit, sade",
+    "tenses": "Present: is simple / Past: was simple / Future: will be simple"
+  },
+  {
+    "id": 66,
+    "level": 1,
+    "pos": "v.",
+    "word": "expect",
+    "meaning_tr": "ummak, beklemek",
+    "tenses": "Present: expects / Past: expected / Future: will expect"
+  },
+  {
+    "id": 67,
+    "level": 1,
+    "pos": "n.",
+    "word": "habit",
+    "meaning_tr": "alışkanlık",
+    "tenses": "Present: is a habit / Past: was a habit / Future: will be a habit"
+  },
+  {
+    "id": 68,
+    "level": 1,
+    "pos": "v.",
+    "word": "remember",
+    "meaning_tr": "hatırlamak",
+    "tenses": "Present: remembers / Past: remembered / Future: will remember"
+  },
+  {
+    "id": 69,
+    "level": 1,
+    "pos": "v.",
+    "word": "forget",
+    "meaning_tr": "unutmak",
+    "tenses": "Present: forgets / Past: forgot / Future: will forget"
+  },
+  {
+    "id": 70,
+    "level": 1,
+    "pos": "adj.",
+    "word": "difficult",
+    "meaning_tr": "zor, güç",
+    "tenses": "Present: is difficult / Past: was difficult / Future: will be difficult"
+  },
+  {
+    "id": 71,
+    "level": 1,
+    "pos": "adj.",
+    "word": "easy",
+    "meaning_tr": "kolay",
+    "tenses": "Present: is easy / Past: was easy / Future: will be easy"
+  },
+  {
+    "id": 72,
+    "level": 1,
+    "pos": "v.",
+    "word": "decide",
+    "meaning_tr": "karar vermek",
+    "tenses": "Present: decides / Past: decided / Future: will decide"
+  },
+  {
+    "id": 73,
+    "level": 1,
+    "pos": "n.",
+    "word": "answer",
+    "meaning_tr": "cevap, yanıt",
+    "tenses": "Present: is an answer / Past: was an answer / Future: will be an answer"
+  },
+  {
+    "id": 74,
+    "level": 1,
+    "pos": "v.",
+    "word": "describe",
+    "meaning_tr": "tanımlamak, tarif etmek",
+    "tenses": "Present: describes / Past: described / Future: will describe"
+  },
+  {
+    "id": 75,
+    "level": 1,
+    "pos": "adj.",
+    "word": "different",
+    "meaning_tr": "farklı, değişik",
+    "tenses": "Present: is different / Past: was different / Future: will be different"
+  },
+  {
+    "id": 76,
+    "level": 1,
+    "pos": "v.",
+    "word": "happen",
+    "meaning_tr": "olmak, meydana gelmek",
+    "tenses": "Present: happens / Past: happened / Future: will happen"
+  },
+  {
+    "id": 77,
+    "level": 1,
+    "pos": "n.",
+    "word": "situation",
+    "meaning_tr": "durum, vaziyet",
+    "tenses": "Present: is a situation / Past: was a situation / Future: will be a situation"
+  },
+  {
+    "id": 78,
+    "level": 1,
+    "pos": "v.",
+    "word": "solve",
+    "meaning_tr": "çözmek, çözüme kavuşturmak",
+    "tenses": "Present: solves / Past: solved / Future: will solve"
+  },
+  {
+    "id": 79,
+    "level": 1,
+    "pos": "adj.",
+    "word": "important",
+    "meaning_tr": "önemli, mühim",
+    "tenses": "Present: is important / Past: was important / Future: will be important"
+  },
+  {
+    "id": 80,
+    "level": 1,
+    "pos": "v.",
+    "word": "offer",
+    "meaning_tr": "teklif etmek, sunmak",
+    "tenses": "Present: offers / Past: offered / Future: will offer"
+  },
+  {
+    "id": 81,
+    "level": 1,
+    "pos": "n.",
+    "word": "problem",
+    "meaning_tr": "problem, mesele",
+    "tenses": "Present: is a problem / Past: was a problem / Future: will be a problem"
+  },
+  {
+    "id": 82,
+    "level": 1,
+    "pos": "v.",
+    "word": "learn",
+    "meaning_tr": "öğrenmek",
+    "tenses": "Present: learns / Past: learned / Future: will learn"
+  },
+  {
+    "id": 83,
+    "level": 1,
+    "pos": "v.",
+    "word": "practice",
+    "meaning_tr": "pratik yapmak, uygulamak",
+    "tenses": "Present: practices / Past: practiced / Future: will practice"
+  },
+  {
+    "id": 84,
+    "level": 1,
+    "pos": "adj.",
+    "word": "fast",
+    "meaning_tr": "hızlı, çabuk",
+    "tenses": "Present: is fast / Past: was fast / Future: will be fast"
+  },
+  {
+    "id": 85,
+    "level": 1,
+    "pos": "adj.",
+    "word": "slow",
+    "meaning_tr": "yavaş",
+    "tenses": "Present: is slow / Past: was slow / Future: will be slow"
+  },
+  {
+    "id": 86,
+    "level": 1,
+    "pos": "v.",
+    "word": "start",
+    "meaning_tr": "başlamak, başlatmak",
+    "tenses": "Present: starts / Past: started / Future: will start"
+  },
+  {
+    "id": 87,
+    "level": 1,
+    "pos": "v.",
+    "word": "finish",
+    "meaning_tr": "bitirmek, sona ermek",
+    "tenses": "Present: finishes / Past: finished / Future: will finish"
+  },
+  {
+    "id": 88,
+    "level": 1,
+    "pos": "n.",
+    "word": "time",
+    "meaning_tr": "zaman, vakit",
+    "tenses": "Present: is time / Past: was time / Future: will be time"
+  },
+  {
+    "id": 89,
+    "level": 1,
+    "pos": "v.",
+    "word": "need",
+    "meaning_tr": "ihtiyaç duymak, gerekmesi",
+    "tenses": "Present: needs / Past: needed / Future: will need"
+  },
+  {
+    "id": 90,
+    "level": 1,
+    "pos": "v.",
+    "word": "help",
+    "meaning_tr": "yardım etmek, yardımcı olmak",
+    "tenses": "Present: helps / Past: helped / Future: will help"
+  },
+  {
+    "id": 91,
+    "level": 1,
+    "pos": "adj.",
+    "word": "true",
+    "meaning_tr": "doğru, gerçek",
+    "tenses": "Present: is true / Past: was true / Future: will be true"
+  },
+  {
+    "id": 92,
+    "level": 1,
+    "pos": "adj.",
+    "word": "wrong",
+    "meaning_tr": "yanlış, hatalı",
+    "tenses": "Present: is wrong / Past: was wrong / Future: will be wrong"
+  },
+  {
+    "id": 93,
+    "level": 1,
+    "pos": "v.",
+    "word": "ask",
+    "meaning_tr": "sormak, istemek",
+    "tenses": "Present: asks / Past: asked / Future: will ask"
+  },
+  {
+    "id": 94,
+    "level": 1,
+    "pos": "v.",
+    "word": "reply",
+    "meaning_tr": "yanıtlamak, cevap vermek",
+    "tenses": "Present: replies / Past: replied / Future: will reply"
+  },
+  {
+    "id": 95,
+    "level": 1,
+    "pos": "n.",
+    "word": "word",
+    "meaning_tr": "kelime, sözcük",
+    "tenses": "Present: is a word / Past: was a word / Future: will be a word"
+  },
+  {
+    "id": 96,
+    "level": 1,
+    "pos": "v.",
+    "word": "understand",
+    "meaning_tr": "anlamak, kavramak",
+    "tenses": "Present: understands / Past: understood / Future: will understand"
+  },
+  {
+    "id": 97,
+    "level": 1,
+    "pos": "v.",
+    "word": "repeat",
+    "meaning_tr": "tekrarlamak, yinelemek",
+    "tenses": "Present: repeats / Past: repeated / Future: will repeat"
+  },
+  {
+    "id": 98,
+    "level": 1,
+    "pos": "adj.",
+    "word": "new",
+    "meaning_tr": "yeni",
+    "tenses": "Present: is new / Past: was new / Future: will be new"
+  },
+  {
+    "id": 99,
+    "level": 1,
+    "pos": "adj.",
+    "word": "old",
+    "meaning_tr": "eski, yaşlı",
+    "tenses": "Present: is old / Past: was old / Future: will be old"
+  },
+  {
+    "id": 100,
+    "level": 1,
+    "pos": "v.",
+    "word": "use",
+    "meaning_tr": "kullanmak, faydalanmak",
+    "tenses": "Present: uses / Past: used / Future: will use"
+  },
+  {
+    "id": 101,
+    "level": 2,
+    "pos": "v.",
+    "word": "organize",
+    "meaning_tr": "düzenlemek, organize etmek",
+    "tenses": "Present: organizes / Past: organized / Future: will organize"
+  },
+  {
+    "id": 102,
+    "level": 2,
+    "pos": "n.",
+    "word": "process",
+    "meaning_tr": "süreç, işlem",
+    "tenses": "Present: is a process / Past: was a process / Future: will be a process"
+  },
+  {
+    "id": 103,
+    "level": 2,
+    "pos": "v.",
+    "word": "achieve",
+    "meaning_tr": "başarmak, elde etmek",
+    "tenses": "Present: achieves / Past: achieved / Future: will achieve"
+  },
+  {
+    "id": 104,
+    "level": 2,
+    "pos": "adj.",
+    "word": "efficient",
+    "meaning_tr": "verimli, etkin",
+    "tenses": "Present: is efficient / Past: was efficient / Future: will be efficient"
+  },
+  {
+    "id": 105,
+    "level": 2,
+    "pos": "v.",
+    "word": "estimate",
+    "meaning_tr": "tahmin etmek, öngörmek",
+    "tenses": "Present: estimates / Past: estimated / Future: will estimate"
+  },
+  {
+    "id": 106,
+    "level": 2,
+    "pos": "n.",
+    "word": "task",
+    "meaning_tr": "görev, iş",
+    "tenses": "Present: is a task / Past: was a task / Future: will be a task"
+  },
+  {
+    "id": 107,
+    "level": 2,
+    "pos": "v.",
+    "word": "update",
+    "meaning_tr": "güncellemek",
+    "tenses": "Present: updates / Past: updated / Future: will update"
+  },
+  {
+    "id": 108,
+    "level": 2,
+    "pos": "v.",
+    "word": "inform",
+    "meaning_tr": "bilgilendirmek",
+    "tenses": "Present: informs / Past: informed / Future: will inform"
+  },
+  {
+    "id": 109,
+    "level": 2,
+    "pos": "n.",
+    "word": "method",
+    "meaning_tr": "yöntem, metot",
+    "tenses": "Present: is a method / Past: was a method / Future: will be a method"
+  },
+  {
+    "id": 110,
+    "level": 2,
+    "pos": "v.",
+    "word": "request",
+    "meaning_tr": "talep etmek, istemek",
+    "tenses": "Present: requests / Past: requested / Future: will request"
+  },
+  {
+    "id": 111,
+    "level": 2,
+    "pos": "adj.",
+    "word": "practical",
+    "meaning_tr": "pratik, kullanışlı",
+    "tenses": "Present: is practical / Past: was practical / Future: will be practical"
+  },
+  {
+    "id": 112,
+    "level": 2,
+    "pos": "v.",
+    "word": "identify",
+    "meaning_tr": "belirlemek, tanımlamak",
+    "tenses": "Present: identifies / Past: identified / Future: will identify"
+  },
+  {
+    "id": 113,
+    "level": 2,
+    "pos": "n.",
+    "word": "resource",
+    "meaning_tr": "kaynak",
+    "tenses": "Present: is a resource / Past: was a resource / Future: will be a resource"
+  },
+  {
+    "id": 114,
+    "level": 2,
+    "pos": "v.",
+    "word": "arrange",
+    "meaning_tr": "ayarlamak, düzenlemek",
+    "tenses": "Present: arranges / Past: arranged / Future: will arrange"
+  },
+  {
+    "id": 115,
+    "level": 2,
+    "pos": "adj.",
+    "word": "suitable",
+    "meaning_tr": "uygun, elverişli",
+    "tenses": "Present: is suitable / Past: was suitable / Future: will be suitable"
+  },
+  {
+    "id": 116,
+    "level": 2,
+    "pos": "v.",
+    "word": "measure",
+    "meaning_tr": "ölçmek, ölçüm yapmak",
+    "tenses": "Present: measures / Past: measured / Future: will measure"
+  },
+  {
+    "id": 117,
+    "level": 2,
+    "pos": "n.",
+    "word": "standard",
+    "meaning_tr": "standart, ölçü",
+    "tenses": "Present: is a standard / Past: was a standard / Future: will be a standard"
+  },
+  {
+    "id": 118,
+    "level": 2,
+    "pos": "v.",
+    "word": "remind",
+    "meaning_tr": "hatırlatmak",
+    "tenses": "Present: reminds / Past: reminded / Future: will remind"
+  },
+  {
+    "id": 119,
+    "level": 2,
+    "pos": "adj.",
+    "word": "specific",
+    "meaning_tr": "belirli, özel, net",
+    "tenses": "Present: is specific / Past: was specific / Future: will be specific"
+  },
+  {
+    "id": 120,
+    "level": 2,
+    "pos": "v.",
+    "word": "continue",
+    "meaning_tr": "devam etmek, sürdürmek",
+    "tenses": "Present: continues / Past: continued / Future: will continue"
+  },
+  {
+    "id": 121,
+    "level": 2,
+    "pos": "n.",
+    "word": "limit",
+    "meaning_tr": "sınır, limit",
+    "tenses": "Present: is a limit / Past: was a limit / Future: will be a limit"
+  },
+  {
+    "id": 122,
+    "level": 2,
+    "pos": "v.",
+    "word": "apply",
+    "meaning_tr": "uygulamak, başvurmak",
+    "tenses": "Present: applies / Past: applied / Future: will apply"
+  },
+  {
+    "id": 123,
+    "level": 2,
+    "pos": "adj.",
+    "word": "effective",
+    "meaning_tr": "etkili, sonuç veren",
+    "tenses": "Present: is effective / Past: was effective / Future: will be effective"
+  },
+  {
+    "id": 124,
+    "level": 2,
+    "pos": "v.",
+    "word": "separate",
+    "meaning_tr": "ayırmak, bölmek",
+    "tenses": "Present: separates / Past: separated / Future: will separate"
+  },
+  {
+    "id": 125,
+    "level": 2,
+    "pos": "n.",
+    "word": "option",
+    "meaning_tr": "seçenek, alternatif",
+    "tenses": "Present: is an option / Past: was an option / Future: will be an option"
+  },
+  {
+    "id": 126,
+    "level": 2,
+    "pos": "v.",
+    "word": "discuss",
+    "meaning_tr": "tartışmak, görüşmek",
+    "tenses": "Present: discusses / Past: discussed / Future: will discuss"
+  },
+  {
+    "id": 127,
+    "level": 2,
+    "pos": "adj.",
+    "word": "regular",
+    "meaning_tr": "düzenli, olağan",
+    "tenses": "Present: is regular / Past: was regular / Future: will be regular"
+  },
+  {
+    "id": 128,
+    "level": 2,
+    "pos": "v.",
+    "word": "observe",
+    "meaning_tr": "gözlemlemek, incelemek",
+    "tenses": "Present: observes / Past: observed / Future: will observe"
+  },
+  {
+    "id": 129,
+    "level": 2,
+    "pos": "n.",
+    "word": "benefit",
+    "meaning_tr": "fayda, yarar",
+    "tenses": "Present: brings a benefit / Past: brought a benefit / Future: will bring a benefit"
+  },
+  {
+    "id": 130,
+    "level": 2,
+    "pos": "v.",
+    "word": "refuse",
+    "meaning_tr": "reddetmek, kabul etmemek",
+    "tenses": "Present: refuses / Past: refused / Future: will refuse"
+  },
+  {
+    "id": 131,
+    "level": 2,
+    "pos": "n.",
+    "word": "cause",
+    "meaning_tr": "neden, sebep",
+    "tenses": "Present: is a cause / Past: was a cause / Future: will be a cause"
+  },
+  {
+    "id": 132,
+    "level": 2,
+    "pos": "v.",
+    "word": "mention",
+    "meaning_tr": "bahsetmek, değinmek",
+    "tenses": "Present: mentions / Past: mentioned / Future: will mention"
+  },
+  {
+    "id": 133,
+    "level": 2,
+    "pos": "adj.",
+    "word": "direct",
+    "meaning_tr": "doğrudan, direkt",
+    "tenses": "Present: is direct / Past: was direct / Future: will be direct"
+  },
+  {
+    "id": 134,
+    "level": 2,
+    "pos": "v.",
+    "word": "supply",
+    "meaning_tr": "sağlamak, tedarik etmek",
+    "tenses": "Present: supplies / Past: supplied / Future: will supply"
+  },
+  {
+    "id": 135,
+    "level": 2,
+    "pos": "adj.",
+    "word": "flexible",
+    "meaning_tr": "esnek, uyumlu",
+    "tenses": "Present: is flexible / Past: was flexible / Future: will be flexible"
+  },
+  {
+    "id": 136,
+    "level": 2,
+    "pos": "n.",
+    "word": "target",
+    "meaning_tr": "hedef, amaç",
+    "tenses": "Present: is a target / Past: was a target / Future: will be a target"
+  },
+  {
+    "id": 137,
+    "level": 2,
+    "pos": "v.",
+    "word": "combine",
+    "meaning_tr": "birleştirmek, harmanlamak",
+    "tenses": "Present: combines / Past: combined / Future: will combine"
+  },
+  {
+    "id": 138,
+    "level": 2,
+    "pos": "v.",
+    "word": "prefer",
+    "meaning_tr": "tercih etmek, yeğlemek",
+    "tenses": "Present: prefers / Past: preferred / Future: will prefer"
+  },
+  {
+    "id": 139,
+    "level": 2,
+    "pos": "n.",
+    "word": "step",
+    "meaning_tr": "adım, aşama",
+    "tenses": "Present: is a step / Past: was a step / Future: will be a step"
+  },
+  {
+    "id": 140,
+    "level": 2,
+    "pos": "v.",
+    "word": "exchange",
+    "meaning_tr": "değiştirmek, takas etmek",
+    "tenses": "Present: exchanges / Past: exchanged / Future: will exchange"
+  },
+  {
+    "id": 141,
+    "level": 2,
+    "pos": "adj.",
+    "word": "exact",
+    "meaning_tr": "tam, kesin, birebir",
+    "tenses": "Present: is exact / Past: was exact / Future: will be exact"
+  },
+  {
+    "id": 142,
+    "level": 2,
+    "pos": "n.",
+    "word": "rule",
+    "meaning_tr": "kural",
+    "tenses": "Present: is a rule / Past: was a rule / Future: will be a rule"
+  },
+  {
+    "id": 143,
+    "level": 2,
+    "pos": "v.",
+    "word": "expand",
+    "meaning_tr": "genişletmek, büyütmek",
+    "tenses": "Present: expands / Past: expanded / Future: will expand"
+  },
+  {
+    "id": 144,
+    "level": 2,
+    "pos": "adj.",
+    "word": "constant",
+    "meaning_tr": "sabit, sürekli",
+    "tenses": "Present: is constant / Past: was constant / Future: will be constant"
+  },
+  {
+    "id": 145,
+    "level": 2,
+    "pos": "v.",
+    "word": "protect",
+    "meaning_tr": "korumak, muhafaza etmek",
+    "tenses": "Present: protects / Past: protected / Future: will protect"
+  },
+  {
+    "id": 146,
+    "level": 2,
+    "pos": "n.",
+    "word": "order",
+    "meaning_tr": "sıra, düzen, sipariş",
+    "tenses": "Present: is in order / Past: was in order / Future: will be in order"
+  },
+  {
+    "id": 147,
+    "level": 2,
+    "pos": "adj.",
+    "word": "aware",
+    "meaning_tr": "farkında, haberdar",
+    "tenses": "Present: is aware / Past: was aware / Future: will be aware"
+  },
+  {
+    "id": 148,
+    "level": 2,
+    "pos": "v.",
+    "word": "remove",
+    "meaning_tr": "kaldırmak, çıkarmak",
+    "tenses": "Present: removes / Past: removed / Future: will remove"
+  },
+  {
+    "id": 149,
+    "level": 2,
+    "pos": "n.",
+    "word": "value",
+    "meaning_tr": "değer",
+    "tenses": "Present: has value / Past: had value / Future: will have value"
+  },
+  {
+    "id": 150,
+    "level": 2,
+    "pos": "v.",
+    "word": "prove",
+    "meaning_tr": "kanıtlamak, ispatlamak",
+    "tenses": "Present: proves / Past: proved / Future: will prove"
+  },
+  {
+    "id": 151,
+    "level": 2,
+    "pos": "adj.",
+    "word": "helpful",
+    "meaning_tr": "yardımcı, faydalı",
+    "tenses": "Present: is helpful / Past: was helpful / Future: will be helpful"
+  },
+  {
+    "id": 152,
+    "level": 2,
+    "pos": "n.",
+    "word": "effect",
+    "meaning_tr": "etki, sonuç",
+    "tenses": "Present: has an effect / Past: had an effect / Future: will have an effect"
+  },
+  {
+    "id": 153,
+    "level": 2,
+    "pos": "adj.",
+    "word": "normal",
+    "meaning_tr": "normal, olağan",
+    "tenses": "Present: is normal / Past: was normal / Future: will be normal"
+  },
+  {
+    "id": 154,
+    "level": 2,
+    "pos": "n.",
+    "word": "level",
+    "meaning_tr": "seviye, düzey",
+    "tenses": "Present: is a level / Past: was a level / Future: will be a level"
+  },
+  {
+    "id": 155,
+    "level": 2,
+    "pos": "adj.",
+    "word": "positive",
+    "meaning_tr": "olumlu, pozitif",
+    "tenses": "Present: is positive / Past: was positive / Future: will be positive"
+  },
+  {
+    "id": 156,
+    "level": 2,
+    "pos": "n.",
+    "word": "system",
+    "meaning_tr": "sistem, düzen",
+    "tenses": "Present: is a system / Past: was a system / Future: will be a system"
+  },
+  {
+    "id": 157,
+    "level": 2,
+    "pos": "adj.",
+    "word": "negative",
+    "meaning_tr": "olumsuz, negatif",
+    "tenses": "Present: is negative / Past: was negative / Future: will be negative"
+  },
+  {
+    "id": 158,
+    "level": 2,
+    "pos": "n.",
+    "word": "plan",
+    "meaning_tr": "plan, tasarım",
+    "tenses": "Present: is a plan / Past: was a plan / Future: will be a plan"
+  },
+  {
+    "id": 159,
+    "level": 2,
+    "pos": "adj.",
+    "word": "serious",
+    "meaning_tr": "ciddi, önemli",
+    "tenses": "Present: is serious / Past: was serious / Future: will be serious"
+  },
+  {
+    "id": 160,
+    "level": 2,
+    "pos": "n.",
+    "word": "part",
+    "meaning_tr": "parça, kısım, bölüm",
+    "tenses": "Present: is a part / Past: was a part / Future: will be a part"
+  },
+  {
+    "id": 161,
+    "level": 2,
+    "pos": "adj.",
+    "word": "local",
+    "meaning_tr": "yerel, bölgesel",
+    "tenses": "Present: is local / Past: was local / Future: will be local"
+  },
+  {
+    "id": 162,
+    "level": 2,
+    "pos": "n.",
+    "word": "point",
+    "meaning_tr": "nokta, husus",
+    "tenses": "Present: is a point / Past: was a point / Future: will be a point"
+  },
+  {
+    "id": 163,
+    "level": 2,
+    "pos": "adj.",
+    "word": "main",
+    "meaning_tr": "ana, temel, başlıca",
+    "tenses": "Present: is the main / Past: was the main / Future: will be the main"
+  },
+  {
+    "id": 164,
+    "level": 2,
+    "pos": "n.",
+    "word": "case",
+    "meaning_tr": "durum, olay, vaka",
+    "tenses": "Present: is a case / Past: was a case / Future: will be a case"
+  },
+  {
+    "id": 165,
+    "level": 2,
+    "pos": "adj.",
+    "word": "final",
+    "meaning_tr": "son, nihai",
+    "tenses": "Present: is final / Past: was final / Future: will be final"
+  },
+  {
+    "id": 166,
+    "level": 2,
+    "pos": "n.",
+    "word": "form",
+    "meaning_tr": "biçim, şekil, form",
+    "tenses": "Present: is a form / Past: was a form / Future: will be a form"
+  },
+  {
+    "id": 167,
+    "level": 2,
+    "pos": "adj.",
+    "word": "single",
+    "meaning_tr": "tek, yalnızca bir",
+    "tenses": "Present: is a single / Past: was a single / Future: will be a single"
+  },
+  {
+    "id": 168,
+    "level": 2,
+    "pos": "n.",
+    "word": "type",
+    "meaning_tr": "tür, tip, çeşit",
+    "tenses": "Present: is a type / Past: was a type / Future: will be a type"
+  },
+  {
+    "id": 169,
+    "level": 2,
+    "pos": "adj.",
+    "word": "recent",
+    "meaning_tr": "son zamanlardaki, yakın tarihli",
+    "tenses": "Present: is recent / Past: was recent / Future: will be recent"
+  },
+  {
+    "id": 170,
+    "level": 2,
+    "pos": "n.",
+    "word": "group",
+    "meaning_tr": "grup, topluluk",
+    "tenses": "Present: is a group / Past: was a group / Future: will be a group"
+  },
+  {
+    "id": 171,
+    "level": 2,
+    "pos": "v.",
+    "word": "check",
+    "meaning_tr": "kontrol etmek, denetlemek",
+    "tenses": "Present: checks / Past: checked / Future: will check"
+  },
+  {
+    "id": 172,
+    "level": 2,
+    "pos": "n.",
+    "word": "report",
+    "meaning_tr": "rapor, tutanak",
+    "tenses": "Present: is a report / Past: was a report / Future: will be a report"
+  },
+  {
+    "id": 173,
+    "level": 2,
+    "pos": "v.",
+    "word": "send",
+    "meaning_tr": "göndermek, yollamak",
+    "tenses": "Present: sends / Past: sent / Future: will send"
+  },
+  {
+    "id": 174,
+    "level": 2,
+    "pos": "v.",
+    "word": "receive",
+    "meaning_tr": "almak, teslim almak",
+    "tenses": "Present: receives / Past: received / Future: will receive"
+  },
+  {
+    "id": 175,
+    "level": 2,
+    "pos": "n.",
+    "word": "meeting",
+    "meaning_tr": "toplantı, görüşme",
+    "tenses": "Present: is a meeting / Past: was a meeting / Future: will be a meeting"
+  },
+  {
+    "id": 176,
+    "level": 2,
+    "pos": "v.",
+    "word": "plan",
+    "meaning_tr": "planlamak, tasarlamak",
+    "tenses": "Present: plans / Past: planned / Future: will plan"
+  },
+  {
+    "id": 177,
+    "level": 2,
+    "pos": "n.",
+    "word": "team",
+    "meaning_tr": "ekip, takım",
+    "tenses": "Present: is a team / Past: was a team / Future: will be a team"
+  },
+  {
+    "id": 178,
+    "level": 2,
+    "pos": "v.",
+    "word": "build",
+    "meaning_tr": "kurmak, inşa etmek",
+    "tenses": "Present: builds / Past: built / Future: will build"
+  },
+  {
+    "id": 179,
+    "level": 2,
+    "pos": "n.",
+    "word": "role",
+    "meaning_tr": "rol, görev",
+    "tenses": "Present: is a role / Past: was a role / Future: will be a role"
+  },
+  {
+    "id": 180,
+    "level": 2,
+    "pos": "v.",
+    "word": "test",
+    "meaning_tr": "test etmek, sınamak",
+    "tenses": "Present: tests / Past: tested / Future: will test"
+  },
+  {
+    "id": 181,
+    "level": 2,
+    "pos": "n.",
+    "word": "quality",
+    "meaning_tr": "kalite, nitelik",
+    "tenses": "Present: has quality / Past: had quality / Future: will have quality"
+  },
+  {
+    "id": 182,
+    "level": 2,
+    "pos": "v.",
+    "word": "save",
+    "meaning_tr": "kaydetmek, tasarruf etmek",
+    "tenses": "Present: saves / Past: saved / Future: will save"
+  },
+  {
+    "id": 183,
+    "level": 2,
+    "pos": "n.",
+    "word": "cost",
+    "meaning_tr": "maliyet, bedel",
+    "tenses": "Present: is a cost / Past: was a cost / Future: will be a cost"
+  },
+  {
+    "id": 184,
+    "level": 2,
+    "pos": "v.",
+    "word": "fix",
+    "meaning_tr": "düzeltmek, onarmak",
+    "tenses": "Present: fixes / Past: fixed / Future: will fix"
+  },
+  {
+    "id": 185,
+    "level": 2,
+    "pos": "n.",
+    "word": "error",
+    "meaning_tr": "hata, arıza",
+    "tenses": "Present: is an error / Past: was an error / Future: will be an error"
+  },
+  {
+    "id": 186,
+    "level": 2,
+    "pos": "v.",
+    "word": "run",
+    "meaning_tr": "çalıştırmak, yürütmek",
+    "tenses": "Present: runs / Past: ran / Future: will run"
+  },
+  {
+    "id": 187,
+    "level": 2,
+    "pos": "n.",
+    "word": "tool",
+    "meaning_tr": "araç, gereç",
+    "tenses": "Present: is a tool / Past: was a tool / Future: will be a tool"
+  },
+  {
+    "id": 188,
+    "level": 2,
+    "pos": "v.",
+    "word": "join",
+    "meaning_tr": "katılmak, birleşmek",
+    "tenses": "Present: joins / Past: joined / Future: will join"
+  },
+  {
+    "id": 189,
+    "level": 2,
+    "pos": "n.",
+    "word": "member",
+    "meaning_tr": "üye, fert",
+    "tenses": "Present: is a member / Past: was a member / Future: will be a member"
+  },
+  {
+    "id": 190,
+    "level": 2,
+    "pos": "v.",
+    "word": "lead",
+    "meaning_tr": "yönetmek, öncülük etmek",
+    "tenses": "Present: leads / Past: led / Future: will lead"
+  },
+  {
+    "id": 191,
+    "level": 2,
+    "pos": "n.",
+    "word": "project",
+    "meaning_tr": "proje, çalışma",
+    "tenses": "Present: is a project / Past: was a project / Future: will be a project"
+  },
+  {
+    "id": 192,
+    "level": 2,
+    "pos": "v.",
+    "word": "set",
+    "meaning_tr": "ayarlamak, belirlemek",
+    "tenses": "Present: sets / Past: set / Future: will set"
+  },
+  {
+    "id": 193,
+    "level": 2,
+    "pos": "n.",
+    "word": "list",
+    "meaning_tr": "liste, döküm",
+    "tenses": "Present: is a list / Past: was a list / Future: will be a list"
+  },
+  {
+    "id": 194,
+    "level": 2,
+    "pos": "v.",
+    "word": "add",
+    "meaning_tr": "eklemek, ilave etmek",
+    "tenses": "Present: adds / Past: added / Future: will add"
+  },
+  {
+    "id": 195,
+    "level": 2,
+    "pos": "n.",
+    "word": "note",
+    "meaning_tr": "not, kayıt",
+    "tenses": "Present: is a note / Past: was a note / Future: will be a note"
+  },
+  {
+    "id": 196,
+    "level": 2,
+    "pos": "v.",
+    "word": "open",
+    "meaning_tr": "açmak, başlatmak",
+    "tenses": "Present: opens / Past: opened / Future: will open"
+  },
+  {
+    "id": 197,
+    "level": 2,
+    "pos": "n.",
+    "word": "date",
+    "meaning_tr": "tarih, gün",
+    "tenses": "Present: is a date / Past: was a date / Future: will be a date"
+  },
+  {
+    "id": 198,
+    "level": 2,
+    "pos": "v.",
+    "word": "close",
+    "meaning_tr": "kapatmak, sonlandırmak",
+    "tenses": "Present: closes / Past: closed / Future: will close"
+  },
+  {
+    "id": 199,
+    "level": 2,
+    "pos": "n.",
+    "word": "area",
+    "meaning_tr": "alan, bölge",
+    "tenses": "Present: is an area / Past: was an area / Future: will be an area"
+  },
+  {
+    "id": 200,
+    "level": 2,
+    "pos": "v.",
+    "word": "keep",
+    "meaning_tr": "tutmak, saklamak",
+    "tenses": "Present: keeps / Past: kept / Future: will keep"
+  },
+  {
+    "id": 201,
+    "level": 3,
+    "pos": "v.",
+    "word": "investigate",
+    "meaning_tr": "araştırmak, incelemek",
+    "tenses": "Present: investigates / Past: investigated / Future: will investigate"
+  },
+  {
+    "id": 202,
+    "level": 3,
+    "pos": "n.",
+    "word": "evidence",
+    "meaning_tr": "kanıt, delil, bulgu",
+    "tenses": "Present: shows evidence / Past: showed evidence / Future: will show evidence"
+  },
+  {
+    "id": 203,
+    "level": 3,
+    "pos": "adj.",
+    "word": "significant",
+    "meaning_tr": "önemli, kayda değer",
+    "tenses": "Present: is significant / Past: was significant / Future: will be significant"
+  },
+  {
+    "id": 204,
+    "level": 3,
+    "pos": "v.",
+    "word": "determine",
+    "meaning_tr": "belirlemek, saptamak",
+    "tenses": "Present: determines / Past: determined / Future: will determine"
+  },
+  {
+    "id": 205,
+    "level": 3,
+    "pos": "n.",
+    "word": "consequence",
+    "meaning_tr": "sonuç, netice, etki",
+    "tenses": "Present: has a consequence / Past: had a consequence / Future: will have a consequence"
+  },
+  {
+    "id": 206,
+    "level": 3,
+    "pos": "v.",
+    "word": "establish",
+    "meaning_tr": "kurmak, oluşturmak",
+    "tenses": "Present: establishes / Past: established / Future: will establish"
+  },
+  {
+    "id": 207,
+    "level": 3,
+    "pos": "adj.",
+    "word": "consistent",
+    "meaning_tr": "tutarlı, istikrarlı",
+    "tenses": "Present: is consistent / Past: was consistent / Future: will be consistent"
+  },
+  {
+    "id": 208,
+    "level": 3,
+    "pos": "v.",
+    "word": "guarantee",
+    "meaning_tr": "garanti etmek, güvence vermek",
+    "tenses": "Present: guarantees / Past: guaranteed / Future: will guarantee"
+  },
+  {
+    "id": 209,
+    "level": 3,
+    "pos": "n.",
+    "word": "approach",
+    "meaning_tr": "yaklaşım, yöntem",
+    "tenses": "Present: is an approach / Past: was an approach / Future: will be an approach"
+  },
+  {
+    "id": 210,
+    "level": 3,
+    "pos": "adj.",
+    "word": "sufficient",
+    "meaning_tr": "yeterli, kâfi",
+    "tenses": "Present: is sufficient / Past: was sufficient / Future: will be sufficient"
+  },
+  {
+    "id": 211,
+    "level": 3,
+    "pos": "v.",
+    "word": "clarify",
+    "meaning_tr": "açıklığa kavuşturmak, netleştirmek",
+    "tenses": "Present: clarifies / Past: clarified / Future: will clarify"
+  },
+  {
+    "id": 212,
+    "level": 3,
+    "pos": "n.",
+    "word": "condition",
+    "meaning_tr": "koşul, şart, durum",
+    "tenses": "Present: is a condition / Past: was a condition / Future: will be a condition"
+  },
+  {
+    "id": 213,
+    "level": 3,
+    "pos": "v.",
+    "word": "contribute",
+    "meaning_tr": "katkı sağlamak, katkıda bulunmak",
+    "tenses": "Present: contributes / Past: contributed / Future: will contribute"
+  },
+  {
+    "id": 214,
+    "level": 3,
+    "pos": "v.",
+    "word": "occur",
+    "meaning_tr": "meydana gelmek, oluşmak",
+    "tenses": "Present: occurs / Past: occurred / Future: will occur"
+  },
+  {
+    "id": 215,
+    "level": 3,
+    "pos": "n.",
+    "word": "requirement",
+    "meaning_tr": "gereklilik, şart, talep",
+    "tenses": "Present: is a requirement / Past: was a requirement / Future: will be a requirement"
+  },
+  {
+    "id": 216,
+    "level": 3,
+    "pos": "v.",
+    "word": "ensure",
+    "meaning_tr": "sağlamak, emin olmak",
+    "tenses": "Present: ensures / Past: ensured / Future: will ensure"
+  },
+  {
+    "id": 217,
+    "level": 3,
+    "pos": "adj.",
+    "word": "complex",
+    "meaning_tr": "karmaşık, çok katmanlı",
+    "tenses": "Present: is complex / Past: was complex / Future: will be complex"
+  },
+  {
+    "id": 218,
+    "level": 3,
+    "pos": "v.",
+    "word": "demonstrate",
+    "meaning_tr": "göstermek, kanıtlamak",
+    "tenses": "Present: demonstrates / Past: demonstrated / Future: will demonstrate"
+  },
+  {
+    "id": 219,
+    "level": 3,
+    "pos": "n.",
+    "word": "priority",
+    "meaning_tr": "öncelik",
+    "tenses": "Present: is a priority / Past: was a priority / Future: will be a priority"
+  },
+  {
+    "id": 220,
+    "level": 3,
+    "pos": "adj.",
+    "word": "permanent",
+    "meaning_tr": "kalıcı, daimi",
+    "tenses": "Present: is permanent / Past: was permanent / Future: will be permanent"
+  },
+  {
+    "id": 221,
+    "level": 3,
+    "pos": "v.",
+    "word": "eliminate",
+    "meaning_tr": "ortadan kaldırmak, elemek",
+    "tenses": "Present: eliminates / Past: eliminated / Future: will eliminate"
+  },
+  {
+    "id": 222,
+    "level": 3,
+    "pos": "n.",
+    "word": "factor",
+    "meaning_tr": "etken, faktör, unsur",
+    "tenses": "Present: is a factor / Past: was a factor / Future: will be a factor"
+  },
+  {
+    "id": 223,
+    "level": 3,
+    "pos": "v.",
+    "word": "assess",
+    "meaning_tr": "değerlendirmek, incelemek",
+    "tenses": "Present: assesses / Past: assessed / Future: will assess"
+  },
+  {
+    "id": 224,
+    "level": 3,
+    "pos": "adj.",
+    "word": "temporary",
+    "meaning_tr": "geçici",
+    "tenses": "Present: is temporary / Past: was temporary / Future: will be temporary"
+  },
+  {
+    "id": 225,
+    "level": 3,
+    "pos": "v.",
+    "word": "indicate",
+    "meaning_tr": "göstermek, işaret etmek",
+    "tenses": "Present: indicates / Past: indicated / Future: will indicate"
+  },
+  {
+    "id": 226,
+    "level": 3,
+    "pos": "n.",
+    "word": "procedure",
+    "meaning_tr": "prosedür, usul, işlem sırası",
+    "tenses": "Present: is a procedure / Past: was a procedure / Future: will be a procedure"
+  },
+  {
+    "id": 227,
+    "level": 3,
+    "pos": "v.",
+    "word": "adapt",
+    "meaning_tr": "uyum sağlamak, uyarlamak",
+    "tenses": "Present: adapts / Past: adapted / Future: will adapt"
+  },
+  {
+    "id": 228,
+    "level": 3,
+    "pos": "adj.",
+    "word": "appropriate",
+    "meaning_tr": "uygun, yerinde",
+    "tenses": "Present: is appropriate / Past: was appropriate / Future: will be appropriate"
+  },
+  {
+    "id": 229,
+    "level": 3,
+    "pos": "n.",
+    "word": "outcome",
+    "meaning_tr": "sonuç, netice",
+    "tenses": "Present: is an outcome / Past: was an outcome / Future: will be an outcome"
+  },
+  {
+    "id": 230,
+    "level": 3,
+    "pos": "v.",
+    "word": "distribute",
+    "meaning_tr": "dağıtmak, paylaştırmak",
+    "tenses": "Present: distributes / Past: distributed / Future: will distribute"
+  },
+  {
+    "id": 231,
+    "level": 3,
+    "pos": "v.",
+    "word": "monitor",
+    "meaning_tr": "izlemek, takip etmek",
+    "tenses": "Present: monitors / Past: monitored / Future: will monitor"
+  },
+  {
+    "id": 232,
+    "level": 3,
+    "pos": "n.",
+    "word": "accuracy",
+    "meaning_tr": "doğruluk, kesinlik",
+    "tenses": "Present: shows accuracy / Past: showed accuracy / Future: will show accuracy"
+  },
+  {
+    "id": 233,
+    "level": 3,
+    "pos": "v.",
+    "word": "obtain",
+    "meaning_tr": "elde etmek, edinmek",
+    "tenses": "Present: obtains / Past: obtained / Future: will obtain"
+  },
+  {
+    "id": 234,
+    "level": 3,
+    "pos": "adj.",
+    "word": "critical",
+    "meaning_tr": "kritik, hayati",
+    "tenses": "Present: is critical / Past: was critical / Future: will be critical"
+  },
+  {
+    "id": 235,
+    "level": 3,
+    "pos": "v.",
+    "word": "preserve",
+    "meaning_tr": "korumak, saklamak",
+    "tenses": "Present: preserves / Past: preserved / Future: will preserve"
+  },
+  {
+    "id": 236,
+    "level": 3,
+    "pos": "n.",
+    "word": "variety",
+    "meaning_tr": "çeşitlilik, tür",
+    "tenses": "Present: offers variety / Past: offered variety / Future: will offer variety"
+  },
+  {
+    "id": 237,
+    "level": 3,
+    "pos": "v.",
+    "word": "specify",
+    "meaning_tr": "belirtmek, açıkça tanımlamak",
+    "tenses": "Present: specifies / Past: specified / Future: will specify"
+  },
+  {
+    "id": 238,
+    "level": 3,
+    "pos": "v.",
+    "word": "consult",
+    "meaning_tr": "danışmak, görüş almak",
+    "tenses": "Present: consults / Past: consulted / Future: will consult"
+  },
+  {
+    "id": 239,
+    "level": 3,
+    "pos": "n.",
+    "word": "efficiency",
+    "meaning_tr": "verimlilik, etkinlik",
+    "tenses": "Present: improves efficiency / Past: improved efficiency / Future: will improve efficiency"
+  },
+  {
+    "id": 240,
+    "level": 3,
+    "pos": "v.",
+    "word": "respond",
+    "meaning_tr": "yanıt vermek, tepki göstermek",
+    "tenses": "Present: responds / Past: responded / Future: will respond"
+  },
+  {
+    "id": 241,
+    "level": 3,
+    "pos": "n.",
+    "word": "structure",
+    "meaning_tr": "yapı, düzen, kuruluş",
+    "tenses": "Present: is a structure / Past: was a structure / Future: will be a structure"
+  },
+  {
+    "id": 242,
+    "level": 3,
+    "pos": "v.",
+    "word": "verify",
+    "meaning_tr": "doğrulamak, sağlamasını yapmak",
+    "tenses": "Present: verifies / Past: verified / Future: will verify"
+  },
+  {
+    "id": 243,
+    "level": 3,
+    "pos": "n.",
+    "word": "impact",
+    "meaning_tr": "etki, darbe, tesir",
+    "tenses": "Present: has an impact / Past: had an impact / Future: will have an impact"
+  },
+  {
+    "id": 244,
+    "level": 3,
+    "pos": "v.",
+    "word": "classify",
+    "meaning_tr": "sınıflandırmak, gruplamak",
+    "tenses": "Present: classifies / Past: classified / Future: will classify"
+  },
+  {
+    "id": 245,
+    "level": 3,
+    "pos": "adj.",
+    "word": "apparent",
+    "meaning_tr": "belli, görünür",
+    "tenses": "Present: is apparent / Past: was apparent / Future: will be apparent"
+  },
+  {
+    "id": 246,
+    "level": 3,
+    "pos": "n.",
+    "word": "aspect",
+    "meaning_tr": "yön, boyut, açı",
+    "tenses": "Present: is an aspect / Past: was an aspect / Future: will be an aspect"
+  },
+  {
+    "id": 247,
+    "level": 3,
+    "pos": "adj.",
+    "word": "obvious",
+    "meaning_tr": "açıkça belli, bariz",
+    "tenses": "Present: is obvious / Past: was obvious / Future: will be obvious"
+  },
+  {
+    "id": 248,
+    "level": 3,
+    "pos": "v.",
+    "word": "generate",
+    "meaning_tr": "üretmek, oluşturmak",
+    "tenses": "Present: generates / Past: generated / Future: will generate"
+  },
+  {
+    "id": 249,
+    "level": 3,
+    "pos": "n.",
+    "word": "capacity",
+    "meaning_tr": "kapasite, hacim",
+    "tenses": "Present: has capacity / Past: had capacity / Future: will have capacity"
+  },
+  {
+    "id": 250,
+    "level": 3,
+    "pos": "n.",
+    "word": "variation",
+    "meaning_tr": "değişkenlik, varyasyon",
+    "tenses": "Present: shows variation / Past: showed variation / Future: will show variation"
+  },
+  {
+    "id": 251,
+    "level": 3,
+    "pos": "n.",
+    "word": "criterion",
+    "meaning_tr": "ölçüt, kriter",
+    "tenses": "Present: is a criterion / Past: was a criterion / Future: will be a criterion"
+  },
+  {
+    "id": 252,
+    "level": 3,
+    "pos": "v.",
+    "word": "approve",
+    "meaning_tr": "onaylamak, geçerli saymak",
+    "tenses": "Present: approves / Past: approved / Future: will approve"
+  },
+  {
+    "id": 253,
+    "level": 3,
+    "pos": "n.",
+    "word": "approval",
+    "meaning_tr": "onay, tasdik",
+    "tenses": "Present: needs approval / Past: needed approval / Future: will need approval"
+  },
+  {
+    "id": 254,
+    "level": 3,
+    "pos": "v.",
+    "word": "inspect",
+    "meaning_tr": "incelemek, denetlemek",
+    "tenses": "Present: inspects / Past: inspected / Future: will inspect"
+  },
+  {
+    "id": 255,
+    "level": 3,
+    "pos": "n.",
+    "word": "inspection",
+    "meaning_tr": "inceleme, denetim, muayene",
+    "tenses": "Present: is an inspection / Past: was an inspection / Future: will be an inspection"
+  },
+  {
+    "id": 256,
+    "level": 3,
+    "pos": "v.",
+    "word": "submit",
+    "meaning_tr": "sunmak, teslim etmek",
+    "tenses": "Present: submits / Past: submitted / Future: will submit"
+  },
+  {
+    "id": 257,
+    "level": 3,
+    "pos": "n.",
+    "word": "summary",
+    "meaning_tr": "özet, icmal",
+    "tenses": "Present: is a summary / Past: was a summary / Future: will be a summary"
+  },
+  {
+    "id": 258,
+    "level": 3,
+    "pos": "v.",
+    "word": "summarize",
+    "meaning_tr": "özetlemek",
+    "tenses": "Present: summarizes / Past: summarized / Future: will summarize"
+  },
+  {
+    "id": 259,
+    "level": 3,
+    "pos": "adj.",
+    "word": "accurate",
+    "meaning_tr": "tam isabetli, hatasız",
+    "tenses": "Present: is accurate / Past: was accurate / Future: will be accurate"
+  },
+  {
+    "id": 260,
+    "level": 3,
+    "pos": "v.",
+    "word": "perform",
+    "meaning_tr": "gerçekleştirmek, icra etmek",
+    "tenses": "Present: performs / Past: performed / Future: will perform"
+  },
+  {
+    "id": 261,
+    "level": 3,
+    "pos": "n.",
+    "word": "performance",
+    "meaning_tr": "performans, başarım",
+    "tenses": "Present: shows performance / Past: showed performance / Future: will show performance"
+  },
+  {
+    "id": 262,
+    "level": 3,
+    "pos": "v.",
+    "word": "operate",
+    "meaning_tr": "çalıştırmak, işletmek",
+    "tenses": "Present: operates / Past: operated / Future: will operate"
+  },
+  {
+    "id": 263,
+    "level": 3,
+    "pos": "n.",
+    "word": "operation",
+    "meaning_tr": "operasyon, işlem, çalıştırma",
+    "tenses": "Present: is an operation / Past: was an operation / Future: will be an operation"
+  },
+  {
+    "id": 264,
+    "level": 3,
+    "pos": "v.",
+    "word": "handle",
+    "meaning_tr": "ele almak, yönetmek, işlemek",
+    "tenses": "Present: handles / Past: handled / Future: will handle"
+  },
+  {
+    "id": 265,
+    "level": 3,
+    "pos": "adj.",
+    "word": "capable",
+    "meaning_tr": "kabiliyetli, yapabilecek güçte",
+    "tenses": "Present: is capable / Past: was capable / Future: will be capable"
+  },
+  {
+    "id": 266,
+    "level": 3,
+    "pos": "n.",
+    "word": "capability",
+    "meaning_tr": "kabiliyet, yetkinlik",
+    "tenses": "Present: has capability / Past: had capability / Future: will have capability"
+  },
+  {
+    "id": 267,
+    "level": 3,
+    "pos": "v.",
+    "word": "transfer",
+    "meaning_tr": "aktarmak, devretmek",
+    "tenses": "Present: transfers / Past: transferred / Future: will transfer"
+  },
+  {
+    "id": 268,
+    "level": 3,
+    "pos": "n.",
+    "word": "storage",
+    "meaning_tr": "depolama, saklama",
+    "tenses": "Present: needs storage / Past: needed storage / Future: will need storage"
+  },
+  {
+    "id": 269,
+    "level": 3,
+    "pos": "v.",
+    "word": "store",
+    "meaning_tr": "depolamak, saklamak",
+    "tenses": "Present: stores / Past: stored / Future: will store"
+  },
+  {
+    "id": 270,
+    "level": 3,
+    "pos": "adj.",
+    "word": "stable",
+    "meaning_tr": "kararlı, dengeli, sabit",
+    "tenses": "Present: is stable / Past: was stable / Future: will be stable"
+  },
+  {
+    "id": 271,
+    "level": 3,
+    "pos": "n.",
+    "word": "stability",
+    "meaning_tr": "kararlılık, denge",
+    "tenses": "Present: keeps stability / Past: kept stability / Future: will keep stability"
+  },
+  {
+    "id": 272,
+    "level": 3,
+    "pos": "v.",
+    "word": "shift",
+    "meaning_tr": "kaydırmak, değiştirmek, vardiya",
+    "tenses": "Present: shifts / Past: shifted / Future: will shift"
+  },
+  {
+    "id": 273,
+    "level": 3,
+    "pos": "n.",
+    "word": "shift",
+    "meaning_tr": "vardiya, geçiş, kayma",
+    "tenses": "Present: is a shift / Past: was a shift / Future: will be a shift"
+  },
+  {
+    "id": 274,
+    "level": 3,
+    "pos": "v.",
+    "word": "release",
+    "meaning_tr": "serbest bırakmak, yayınlamak",
+    "tenses": "Present: releases / Past: released / Future: will release"
+  },
+  {
+    "id": 275,
+    "level": 3,
+    "pos": "n.",
+    "word": "source",
+    "meaning_tr": "kaynak, menşe",
+    "tenses": "Present: is a source / Past: was a source / Future: will be a source"
+  },
+  {
+    "id": 276,
+    "level": 3,
+    "pos": "v.",
+    "word": "trace",
+    "meaning_tr": "iz sürmek, takip etmek",
+    "tenses": "Present: traces / Past: traced / Future: will trace"
+  },
+  {
+    "id": 277,
+    "level": 3,
+    "pos": "n.",
+    "word": "traceability",
+    "meaning_tr": "izlenebilirlik",
+    "tenses": "Present: ensures traceability / Past: ensured traceability / Future: will ensure traceability"
+  },
+  {
+    "id": 278,
+    "level": 3,
+    "pos": "v.",
+    "word": "label",
+    "meaning_tr": "etiketlemek, adlandırmak",
+    "tenses": "Present: labels / Past: labeled / Future: will label"
+  },
+  {
+    "id": 279,
+    "level": 3,
+    "pos": "n.",
+    "word": "label",
+    "meaning_tr": "etiket",
+    "tenses": "Present: is a label / Past: was a label / Future: will be a label"
+  },
+  {
+    "id": 280,
+    "level": 3,
+    "pos": "v.",
+    "word": "sort",
+    "meaning_tr": "ayırmak, sıralamak, tasnif etmek",
+    "tenses": "Present: sorts / Past: sorted / Future: will sort"
+  },
+  {
+    "id": 281,
+    "level": 3,
+    "pos": "adj.",
+    "word": "strict",
+    "meaning_tr": "sıkı, katı, kesin",
+    "tenses": "Present: is strict / Past: was strict / Future: will be strict"
+  },
+  {
+    "id": 282,
+    "level": 3,
+    "pos": "v.",
+    "word": "comply",
+    "meaning_tr": "uymak, uygun davranmak",
+    "tenses": "Present: complies / Past: complied / Future: will comply"
+  },
+  {
+    "id": 283,
+    "level": 3,
+    "pos": "n.",
+    "word": "compliance",
+    "meaning_tr": "uygunluk, uyum",
+    "tenses": "Present: shows compliance / Past: showed compliance / Future: will show compliance"
+  },
+  {
+    "id": 284,
+    "level": 3,
+    "pos": "v.",
+    "word": "warn",
+    "meaning_tr": "uyarmak, ikaz etmek",
+    "tenses": "Present: warns / Past: warned / Future: will warn"
+  },
+  {
+    "id": 285,
+    "level": 3,
+    "pos": "n.",
+    "word": "warning",
+    "meaning_tr": "uyarı, ikaz",
+    "tenses": "Present: is a warning / Past: was a warning / Future: will be a warning"
+  },
+  {
+    "id": 286,
+    "level": 3,
+    "pos": "v.",
+    "word": "repair",
+    "meaning_tr": "tamir etmek, onarmak",
+    "tenses": "Present: repairs / Past: repaired / Future: will repair"
+  },
+  {
+    "id": 287,
+    "level": 3,
+    "pos": "n.",
+    "word": "repair",
+    "meaning_tr": "tamir, onarım",
+    "tenses": "Present: needs repair / Past: needed repair / Future: will need repair"
+  },
+  {
+    "id": 288,
+    "level": 3,
+    "pos": "v.",
+    "word": "upgrade",
+    "meaning_tr": "yükseltmek, güncellemek",
+    "tenses": "Present: upgrades / Past: upgraded / Future: will upgrade"
+  },
+  {
+    "id": 289,
+    "level": 3,
+    "pos": "n.",
+    "word": "batch",
+    "meaning_tr": "parti, grup, seri",
+    "tenses": "Present: is a batch / Past: was a batch / Future: will be a batch"
+  },
+  {
+    "id": 290,
+    "level": 3,
+    "pos": "v.",
+    "word": "log",
+    "meaning_tr": "kayıt düşmek, günlüğe işlemek",
+    "tenses": "Present: logs / Past: logged / Future: will log"
+  },
+  {
+    "id": 291,
+    "level": 3,
+    "pos": "n.",
+    "word": "log",
+    "meaning_tr": "kayıt, günlük",
+    "tenses": "Present: is a log / Past: was a log / Future: will be a log"
+  },
+  {
+    "id": 292,
+    "level": 3,
+    "pos": "v.",
+    "word": "allocate",
+    "meaning_tr": "ayırmak, tahsis etmek",
+    "tenses": "Present: allocates / Past: allocated / Future: will allocate"
+  },
+  {
+    "id": 293,
+    "level": 3,
+    "pos": "adj.",
+    "word": "valid",
+    "meaning_tr": "geçerli, makul",
+    "tenses": "Present: is valid / Past: was valid / Future: will be valid"
+  },
+  {
+    "id": 294,
+    "level": 3,
+    "pos": "n.",
+    "word": "validity",
+    "meaning_tr": "geçerlilik",
+    "tenses": "Present: has validity / Past: had validity / Future: will have validity"
+  },
+  {
+    "id": 295,
+    "level": 3,
+    "pos": "v.",
+    "word": "expose",
+    "meaning_tr": "maruz bırakmak, açığa çıkarmak",
+    "tenses": "Present: exposes / Past: exposed / Future: will expose"
+  },
+  {
+    "id": 296,
+    "level": 3,
+    "pos": "n.",
+    "word": "exposure",
+    "meaning_tr": "maruziyet, açığa çıkma",
+    "tenses": "Present: causes exposure / Past: caused exposure / Future: will cause exposure"
+  },
+  {
+    "id": 297,
+    "level": 3,
+    "pos": "v.",
+    "word": "merge",
+    "meaning_tr": "birleştirmek, birleşmek",
+    "tenses": "Present: merges / Past: merged / Future: will merge"
+  },
+  {
+    "id": 298,
+    "level": 3,
+    "pos": "adj.",
+    "word": "detailed",
+    "meaning_tr": "ayrıntılı, detaylı",
+    "tenses": "Present: is detailed / Past: was detailed / Future: will be detailed"
+  },
+  {
+    "id": 299,
+    "level": 3,
+    "pos": "v.",
+    "word": "restrict",
+    "meaning_tr": "sınırlandırmak, kısıtlamak",
+    "tenses": "Present: restricts / Past: restricted / Future: will restrict"
+  },
+  {
+    "id": 300,
+    "level": 3,
+    "pos": "n.",
+    "word": "restriction",
+    "meaning_tr": "sınırlama, kısıtlama",
+    "tenses": "Present: is a restriction / Past: was a restriction / Future: will be a restriction"
+  },
+  {
+    "id": 301,
+    "level": 4,
+    "pos": "v.",
+    "word": "acknowledge",
+    "meaning_tr": "kabul etmek, onaylamak, teslim etmek",
+    "tenses": "Present: acknowledges / Past: acknowledged / Future: will acknowledge"
+  },
+  {
+    "id": 302,
+    "level": 4,
+    "pos": "n.",
+    "word": "assumption",
+    "meaning_tr": "varsayım, kabullenme",
+    "tenses": "Present: is an assumption / Past: was an assumption / Future: will be an assumption"
+  },
+  {
+    "id": 303,
+    "level": 4,
+    "pos": "v.",
+    "word": "assume",
+    "meaning_tr": "varsaymak, üstlenmek",
+    "tenses": "Present: assumes / Past: assumed / Future: will assume"
+  },
+  {
+    "id": 304,
+    "level": 4,
+    "pos": "adj.",
+    "word": "ambiguous",
+    "meaning_tr": "muğlak, belirsiz, çift anlamlı",
+    "tenses": "Present: is ambiguous / Past: was ambiguous / Future: will be ambiguous"
+  },
+  {
+    "id": 305,
+    "level": 4,
+    "pos": "v.",
+    "word": "anticipate",
+    "meaning_tr": "öngörmek, beklemek, önceden sezmek",
+    "tenses": "Present: anticipates / Past: anticipated / Future: will anticipate"
+  },
+  {
+    "id": 306,
+    "level": 4,
+    "pos": "n.",
+    "word": "alternative",
+    "meaning_tr": "alternatif, seçenek",
+    "tenses": "Present: is an alternative / Past: was an alternative / Future: will be an alternative"
+  },
+  {
+    "id": 307,
+    "level": 4,
+    "pos": "v.",
+    "word": "attribute",
+    "meaning_tr": "bağlamak, atfetmek, dayandırmak",
+    "tenses": "Present: attributes / Past: attributed / Future: will attribute"
+  },
+  {
+    "id": 308,
+    "level": 4,
+    "pos": "adj.",
+    "word": "comprehensive",
+    "meaning_tr": "kapsamlı, geniş içerikli",
+    "tenses": "Present: is comprehensive / Past: was comprehensive / Future: will be comprehensive"
+  },
+  {
+    "id": 309,
+    "level": 4,
+    "pos": "v.",
+    "word": "compensate",
+    "meaning_tr": "telafi etmek, karşılamak",
+    "tenses": "Present: compensates / Past: compensated / Future: will compensate"
+  },
+  {
+    "id": 310,
+    "level": 4,
+    "pos": "n.",
+    "word": "constraint",
+    "meaning_tr": "kısıt, sınırlayıcı etken",
+    "tenses": "Present: is a constraint / Past: was a constraint / Future: will be a constraint"
+  },
+  {
+    "id": 311,
+    "level": 4,
+    "pos": "v.",
+    "word": "constrain",
+    "meaning_tr": "kısıtlamak, zorlamak",
+    "tenses": "Present: constrains / Past: constrained / Future: will constrain"
+  },
+  {
+    "id": 312,
+    "level": 4,
+    "pos": "adj.",
+    "word": "crucial",
+    "meaning_tr": "çok önemli, kritik, belirleyici",
+    "tenses": "Present: is crucial / Past: was crucial / Future: will be crucial"
+  },
+  {
+    "id": 313,
+    "level": 4,
+    "pos": "v.",
+    "word": "deduce",
+    "meaning_tr": "çıkarmak, akıl yürütüp bulmak",
+    "tenses": "Present: deduces / Past: deduced / Future: will deduce"
+  },
+  {
+    "id": 314,
+    "level": 4,
+    "pos": "n.",
+    "word": "discrepancy",
+    "meaning_tr": "uyuşmazlık, tutarsızlık, fark",
+    "tenses": "Present: shows a discrepancy / Past: showed a discrepancy / Future: will show a discrepancy"
+  },
+  {
+    "id": 315,
+    "level": 4,
+    "pos": "v.",
+    "word": "disrupt",
+    "meaning_tr": "aksatmak, bozmak, sekteye uğratmak",
+    "tenses": "Present: disrupts / Past: disrupted / Future: will disrupt"
+  },
+  {
+    "id": 316,
+    "level": 4,
+    "pos": "adj.",
+    "word": "distinct",
+    "meaning_tr": "farklı, ayrı, belirgin",
+    "tenses": "Present: is distinct / Past: was distinct / Future: will be distinct"
+  },
+  {
+    "id": 317,
+    "level": 4,
+    "pos": "v.",
+    "word": "enhance",
+    "meaning_tr": "artırmak, geliştirmek, güçlendirmek",
+    "tenses": "Present: enhances / Past: enhanced / Future: will enhance"
+  },
+  {
+    "id": 318,
+    "level": 4,
+    "pos": "n.",
+    "word": "feasibility",
+    "meaning_tr": "uygulanabilirlik, fizibilite",
+    "tenses": "Present: has feasibility / Past: had feasibility / Future: will have feasibility"
+  },
+  {
+    "id": 319,
+    "level": 4,
+    "pos": "adj.",
+    "word": "feasible",
+    "meaning_tr": "uygulanabilir, yapılabilir",
+    "tenses": "Present: is feasible / Past: was feasible / Future: will be feasible"
+  },
+  {
+    "id": 320,
+    "level": 4,
+    "pos": "v.",
+    "word": "fluctuate",
+    "meaning_tr": "dalgalanmak, değişkenlik göstermek",
+    "tenses": "Present: fluctuates / Past: fluctuated / Future: will fluctuate"
+  },
+  {
+    "id": 321,
+    "level": 4,
+    "pos": "n.",
+    "word": "fluctuation",
+    "meaning_tr": "dalgalanma, oynaklık",
+    "tenses": "Present: causes fluctuation / Past: caused fluctuation / Future: will cause fluctuation"
+  },
+  {
+    "id": 322,
+    "level": 4,
+    "pos": "v.",
+    "word": "formulate",
+    "meaning_tr": "formüle etmek, oluşturmak",
+    "tenses": "Present: formulates / Past: formulated / Future: will formulate"
+  },
+  {
+    "id": 323,
+    "level": 4,
+    "pos": "adj.",
+    "word": "gradual",
+    "meaning_tr": "kademeli, aşamalı",
+    "tenses": "Present: is gradual / Past: was gradual / Future: will be gradual"
+  },
+  {
+    "id": 324,
+    "level": 4,
+    "pos": "v.",
+    "word": "hinder",
+    "meaning_tr": "engellemek, köstek olmak",
+    "tenses": "Present: hinders / Past: hindered / Future: will hinder"
+  },
+  {
+    "id": 325,
+    "level": 4,
+    "pos": "n.",
+    "word": "hypothesis",
+    "meaning_tr": "hipotez, öngörü",
+    "tenses": "Present: is a hypothesis / Past: was a hypothesis / Future: will be a hypothesis"
+  },
+  {
+    "id": 326,
+    "level": 4,
+    "pos": "v.",
+    "word": "implement",
+    "meaning_tr": "uygulamak, hayata geçirmek",
+    "tenses": "Present: implements / Past: implemented / Future: will implement"
+  },
+  {
+    "id": 327,
+    "level": 4,
+    "pos": "n.",
+    "word": "implementation",
+    "meaning_tr": "uygulama, hayata geçirme",
+    "tenses": "Present: takes implementation / Past: took implementation / Future: will take implementation"
+  },
+  {
+    "id": 328,
+    "level": 4,
+    "pos": "v.",
+    "word": "imply",
+    "meaning_tr": "ima etmek, anlamına gelmek",
+    "tenses": "Present: implies / Past: implied / Future: will imply"
+  },
+  {
+    "id": 329,
+    "level": 4,
+    "pos": "n.",
+    "word": "implication",
+    "meaning_tr": "çıkarım, olası etki, ima",
+    "tenses": "Present: has an implication / Past: had an implication / Future: will have an implication"
+  },
+  {
+    "id": 330,
+    "level": 4,
+    "pos": "v.",
+    "word": "infer",
+    "meaning_tr": "sonuç çıkarmak, anlam çıkarmak",
+    "tenses": "Present: infers / Past: inferred / Future: will infer"
+  },
+  {
+    "id": 331,
+    "level": 4,
+    "pos": "adj.",
+    "word": "inherent",
+    "meaning_tr": "doğasında var olan, içkin",
+    "tenses": "Present: is inherent / Past: was inherent / Future: will be inherent"
+  },
+  {
+    "id": 332,
+    "level": 4,
+    "pos": "v.",
+    "word": "initiate",
+    "meaning_tr": "başlatmak, ilk adımı atmak",
+    "tenses": "Present: initiates / Past: initiated / Future: will initiate"
+  },
+  {
+    "id": 333,
+    "level": 4,
+    "pos": "n.",
+    "word": "initiative",
+    "meaning_tr": "inisiyatif, girişim",
+    "tenses": "Present: is an initiative / Past: was an initiative / Future: will be an initiative"
+  },
+  {
+    "id": 334,
+    "level": 4,
+    "pos": "v.",
+    "word": "integrate",
+    "meaning_tr": "entegre etmek, bütünleştirmek",
+    "tenses": "Present: integrates / Past: integrated / Future: will integrate"
+  },
+  {
+    "id": 335,
+    "level": 4,
+    "pos": "n.",
+    "word": "integration",
+    "meaning_tr": "entegrasyon, bütünleşme",
+    "tenses": "Present: needs integration / Past: needed integration / Future: will need integration"
+  },
+  {
+    "id": 336,
+    "level": 4,
+    "pos": "v.",
+    "word": "interpret",
+    "meaning_tr": "yorumlamak, anlamlandırmak",
+    "tenses": "Present: interprets / Past: interpreted / Future: will interpret"
+  },
+  {
+    "id": 337,
+    "level": 4,
+    "pos": "n.",
+    "word": "interpretation",
+    "meaning_tr": "yorum, yorumlama",
+    "tenses": "Present: is an interpretation / Past: was an interpretation / Future: will be an interpretation"
+  },
+  {
+    "id": 338,
+    "level": 4,
+    "pos": "v.",
+    "word": "intervene",
+    "meaning_tr": "müdahale etmek, araya girmek",
+    "tenses": "Present: intervenes / Past: intervened / Future: will intervene"
+  },
+  {
+    "id": 339,
+    "level": 4,
+    "pos": "n.",
+    "word": "intervention",
+    "meaning_tr": "müdahale",
+    "tenses": "Present: requires intervention / Past: required intervention / Future: will require intervention"
+  },
+  {
+    "id": 340,
+    "level": 4,
+    "pos": "adj.",
+    "word": "inevitable",
+    "meaning_tr": "kaçınılmaz",
+    "tenses": "Present: is inevitable / Past: was inevitable / Future: will be inevitable"
+  },
+  {
+    "id": 341,
+    "level": 4,
+    "pos": "v.",
+    "word": "justify",
+    "meaning_tr": "haklı çıkarmak, gerekçelendirmek",
+    "tenses": "Present: justifies / Past: justified / Future: will justify"
+  },
+  {
+    "id": 342,
+    "level": 4,
+    "pos": "n.",
+    "word": "justification",
+    "meaning_tr": "gerekçe, haklı sebep",
+    "tenses": "Present: is a justification / Past: was a justification / Future: will be a justification"
+  },
+  {
+    "id": 343,
+    "level": 4,
+    "pos": "adj.",
+    "word": "legitimate",
+    "meaning_tr": "meşru, geçerli, haklı",
+    "tenses": "Present: is legitimate / Past: was legitimate / Future: will be legitimate"
+  },
+  {
+    "id": 344,
+    "level": 4,
+    "pos": "v.",
+    "word": "mitigate",
+    "meaning_tr": "hafifletmek, azaltmak, yumuşatmak",
+    "tenses": "Present: mitigates / Past: mitigated / Future: will mitigate"
+  },
+  {
+    "id": 345,
+    "level": 4,
+    "pos": "n.",
+    "word": "mitigation",
+    "meaning_tr": "azaltma, hafifletme önlemi",
+    "tenses": "Present: helps mitigation / Past: helped mitigation / Future: will help mitigation"
+  },
+  {
+    "id": 346,
+    "level": 4,
+    "pos": "v.",
+    "word": "modify",
+    "meaning_tr": "değiştirmek, uyarlamak, düzenlemek",
+    "tenses": "Present: modifies / Past: modified / Future: will modify"
+  },
+  {
+    "id": 347,
+    "level": 4,
+    "pos": "n.",
+    "word": "modification",
+    "meaning_tr": "değişiklik, uyarlama",
+    "tenses": "Present: is a modification / Past: was a modification / Future: will be a modification"
+  },
+  {
+    "id": 348,
+    "level": 4,
+    "pos": "adj.",
+    "word": "negligible",
+    "meaning_tr": "önemsiz, ihmal edilebilir",
+    "tenses": "Present: is negligible / Past: was negligible / Future: will be negligible"
+  },
+  {
+    "id": 349,
+    "level": 4,
+    "pos": "v.",
+    "word": "neglect",
+    "meaning_tr": "ihmal etmek, aksatmak",
+    "tenses": "Present: neglects / Past: neglected / Future: will neglect"
+  },
+  {
+    "id": 350,
+    "level": 4,
+    "pos": "v.",
+    "word": "offset",
+    "meaning_tr": "dengelemek, karşılamak",
+    "tenses": "Present: offsets / Past: offset / Future: will offset"
+  },
+  {
+    "id": 351,
+    "level": 4,
+    "pos": "adj.",
+    "word": "optimal",
+    "meaning_tr": "en uygun, optimum",
+    "tenses": "Present: is optimal / Past: was optimal / Future: will be optimal"
+  },
+  {
+    "id": 352,
+    "level": 4,
+    "pos": "v.",
+    "word": "optimize",
+    "meaning_tr": "optimize etmek, en iyi hale getirmek",
+    "tenses": "Present: optimizes / Past: optimized / Future: will optimize"
+  },
+  {
+    "id": 353,
+    "level": 4,
+    "pos": "n.",
+    "word": "optimization",
+    "meaning_tr": "optimizasyon, iyileştirme",
+    "tenses": "Present: improves optimization / Past: improved optimization / Future: will improve optimization"
+  },
+  {
+    "id": 354,
+    "level": 4,
+    "pos": "v.",
+    "word": "overcome",
+    "meaning_tr": "üstesinden gelmek, aşmak",
+    "tenses": "Present: overcomes / Past: overcame / Future: will overcome"
+  },
+  {
+    "id": 355,
+    "level": 4,
+    "pos": "v.",
+    "word": "overlook",
+    "meaning_tr": "gözden kaçırmak, görmezden gelmek",
+    "tenses": "Present: overlooks / Past: overlooked / Future: will overlook"
+  },
+  {
+    "id": 356,
+    "level": 4,
+    "pos": "n.",
+    "word": "parameter",
+    "meaning_tr": "parametre, ölçüt",
+    "tenses": "Present: is a parameter / Past: was a parameter / Future: will be a parameter"
+  },
+  {
+    "id": 357,
+    "level": 4,
+    "pos": "v.",
+    "word": "persist",
+    "meaning_tr": "ısrar etmek, devam etmek, sürmek",
+    "tenses": "Present: persists / Past: persisted / Future: will persist"
+  },
+  {
+    "id": 358,
+    "level": 4,
+    "pos": "adj.",
+    "word": "persistent",
+    "meaning_tr": "ısrarcı, kalıcı, sürekli",
+    "tenses": "Present: is persistent / Past: was persistent / Future: will be persistent"
+  },
+  {
+    "id": 359,
+    "level": 4,
+    "pos": "adj.",
+    "word": "plausible",
+    "meaning_tr": "makul, akla yatkın, olası",
+    "tenses": "Present: is plausible / Past: was plausible / Future: will be plausible"
+  },
+  {
+    "id": 360,
+    "level": 4,
+    "pos": "adj.",
+    "word": "potential",
+    "meaning_tr": "potansiyel, olası",
+    "tenses": "Present: is potential / Past: was potential / Future: will be potential"
+  },
+  {
+    "id": 361,
+    "level": 4,
+    "pos": "n.",
+    "word": "potential",
+    "meaning_tr": "potansiyel, güç",
+    "tenses": "Present: has potential / Past: had potential / Future: will have potential"
+  },
+  {
+    "id": 362,
+    "level": 4,
+    "pos": "n.",
+    "word": "precaution",
+    "meaning_tr": "önlem, tedbir",
+    "tenses": "Present: is a precaution / Past: was a precaution / Future: will be a precaution"
+  },
+  {
+    "id": 363,
+    "level": 4,
+    "pos": "adj.",
+    "word": "precise",
+    "meaning_tr": "kesin, tam, hassas",
+    "tenses": "Present: is precise / Past: was precise / Future: will be precise"
+  },
+  {
+    "id": 364,
+    "level": 4,
+    "pos": "n.",
+    "word": "precision",
+    "meaning_tr": "hassasiyet, kesinlik",
+    "tenses": "Present: requires precision / Past: required precision / Future: will require precision"
+  },
+  {
+    "id": 365,
+    "level": 4,
+    "pos": "v.",
+    "word": "predict",
+    "meaning_tr": "tahmin etmek, öngörmek",
+    "tenses": "Present: predicts / Past: predicted / Future: will predict"
+  },
+  {
+    "id": 366,
+    "level": 4,
+    "pos": "adj.",
+    "word": "preliminary",
+    "meaning_tr": "ön, hazırlık niteliğinde",
+    "tenses": "Present: is preliminary / Past: was preliminary / Future: will be preliminary"
+  },
+  {
+    "id": 367,
+    "level": 4,
+    "pos": "adj.",
+    "word": "primary",
+    "meaning_tr": "birincil, asıl, temel",
+    "tenses": "Present: is primary / Past: was primary / Future: will be primary"
+  },
+  {
+    "id": 368,
+    "level": 4,
+    "pos": "v.",
+    "word": "prioritize",
+    "meaning_tr": "önceliklendirmek",
+    "tenses": "Present: prioritizes / Past: prioritized / Future: will prioritize"
+  },
+  {
+    "id": 369,
+    "level": 4,
+    "pos": "n.",
+    "word": "protocol",
+    "meaning_tr": "protokol, uygulama kuralı",
+    "tenses": "Present: is a protocol / Past: was a protocol / Future: will be a protocol"
+  },
+  {
+    "id": 370,
+    "level": 4,
+    "pos": "adj.",
+    "word": "prominent",
+    "meaning_tr": "öne çıkan, belirgin, tanınmış",
+    "tenses": "Present: is prominent / Past: was prominent / Future: will be prominent"
+  },
+  {
+    "id": 371,
+    "level": 4,
+    "pos": "v.",
+    "word": "promote",
+    "meaning_tr": "teşvik etmek, desteklemek, terfi ettirmek",
+    "tenses": "Present: promotes / Past: promoted / Future: will promote"
+  },
+  {
+    "id": 372,
+    "level": 4,
+    "pos": "n.",
+    "word": "proportion",
+    "meaning_tr": "oran, orantı, pay",
+    "tenses": "Present: is a proportion / Past: was a proportion / Future: will be a proportion"
+  },
+  {
+    "id": 373,
+    "level": 4,
+    "pos": "v.",
+    "word": "propose",
+    "meaning_tr": "önermek, teklif etmek",
+    "tenses": "Present: proposes / Past: proposed / Future: will propose"
+  },
+  {
+    "id": 374,
+    "level": 4,
+    "pos": "n.",
+    "word": "proposal",
+    "meaning_tr": "öneri, teklif",
+    "tenses": "Present: is a proposal / Past: was a proposal / Future: will be a proposal"
+  },
+  {
+    "id": 375,
+    "level": 4,
+    "pos": "adj.",
+    "word": "prospective",
+    "meaning_tr": "gelecekteki, muhtemel, aday",
+    "tenses": "Present: is prospective / Past: was prospective / Future: will be prospective"
+  },
+  {
+    "id": 376,
+    "level": 4,
+    "pos": "adj.",
+    "word": "qualitative",
+    "meaning_tr": "niteliksel, kalitatif",
+    "tenses": "Present: is qualitative / Past: was qualitative / Future: will be qualitative"
+  },
+  {
+    "id": 377,
+    "level": 4,
+    "pos": "adj.",
+    "word": "quantitative",
+    "meaning_tr": "niceliksel, kantitatif",
+    "tenses": "Present: is quantitative / Past: was quantitative / Future: will be quantitative"
+  },
+  {
+    "id": 378,
+    "level": 4,
+    "pos": "n.",
+    "word": "rationale",
+    "meaning_tr": "dayanak, mantıklı gerekçe",
+    "tenses": "Present: is a rationale / Past: was a rationale / Future: will be a rationale"
+  },
+  {
+    "id": 379,
+    "level": 4,
+    "pos": "v.",
+    "word": "reconcile",
+    "meaning_tr": "uzlaştırmak, mutabık kalmak",
+    "tenses": "Present: reconciles / Past: reconciled / Future: will reconcile"
+  },
+  {
+    "id": 380,
+    "level": 4,
+    "pos": "v.",
+    "word": "recover",
+    "meaning_tr": "toparlanmak, geri kazanmak, kurtarmak",
+    "tenses": "Present: recovers / Past: recovered / Future: will recover"
+  },
+  {
+    "id": 381,
+    "level": 4,
+    "pos": "n.",
+    "word": "recovery",
+    "meaning_tr": "toparlanma, geri kazanım",
+    "tenses": "Present: shows recovery / Past: showed recovery / Future: will show recovery"
+  },
+  {
+    "id": 382,
+    "level": 4,
+    "pos": "v.",
+    "word": "refine",
+    "meaning_tr": "inceltmek, iyileştirmek, arıtmak",
+    "tenses": "Present: refines / Past: refined / Future: will refine"
+  },
+  {
+    "id": 383,
+    "level": 4,
+    "pos": "n.",
+    "word": "refinement",
+    "meaning_tr": "iyileştirme, inceltme",
+    "tenses": "Present: needs refinement / Past: needed refinement / Future: will need refinement"
+  },
+  {
+    "id": 384,
+    "level": 4,
+    "pos": "v.",
+    "word": "reinforce",
+    "meaning_tr": "pekiştirmek, güçlendirmek",
+    "tenses": "Present: reinforces / Past: reinforced / Future: will reinforce"
+  },
+  {
+    "id": 385,
+    "level": 4,
+    "pos": "adj.",
+    "word": "relevant",
+    "meaning_tr": "ilgili, alakalı, yerinde",
+    "tenses": "Present: is relevant / Past: was relevant / Future: will be relevant"
+  },
+  {
+    "id": 386,
+    "level": 4,
+    "pos": "v.",
+    "word": "rely",
+    "meaning_tr": "güvenmek, dayanmak",
+    "tenses": "Present: relies / Past: relied / Future: will rely"
+  },
+  {
+    "id": 387,
+    "level": 4,
+    "pos": "v.",
+    "word": "remedy",
+    "meaning_tr": "çare bulmak, gidermek",
+    "tenses": "Present: remedies / Past: remedied / Future: will remedy"
+  },
+  {
+    "id": 388,
+    "level": 4,
+    "pos": "n.",
+    "word": "remedy",
+    "meaning_tr": "çare, çözüm yolu",
+    "tenses": "Present: is a remedy / Past: was a remedy / Future: will be a remedy"
+  },
+  {
+    "id": 389,
+    "level": 4,
+    "pos": "v.",
+    "word": "retain",
+    "meaning_tr": "tutmak, korumak, muhafaza etmek",
+    "tenses": "Present: retains / Past: retained / Future: will retain"
+  },
+  {
+    "id": 390,
+    "level": 4,
+    "pos": "n.",
+    "word": "retention",
+    "meaning_tr": "tutma, akılda tutma, saklama",
+    "tenses": "Present: helps retention / Past: helped retention / Future: will help retention"
+  },
+  {
+    "id": 391,
+    "level": 4,
+    "pos": "v.",
+    "word": "retrieve",
+    "meaning_tr": "geri almak, getirmek, çağırmak",
+    "tenses": "Present: retrieves / Past: retrieved / Future: will retrieve"
+  },
+  {
+    "id": 392,
+    "level": 4,
+    "pos": "v.",
+    "word": "reverse",
+    "meaning_tr": "tersine çevirmek, geri almak",
+    "tenses": "Present: reverses / Past: reversed / Future: will reverse"
+  },
+  {
+    "id": 393,
+    "level": 4,
+    "pos": "n.",
+    "word": "scope",
+    "meaning_tr": "kapsam, alan, çerçeve",
+    "tenses": "Present: is in scope / Past: was in scope / Future: will be in scope"
+  },
+  {
+    "id": 394,
+    "level": 4,
+    "pos": "adj.",
+    "word": "subsequent",
+    "meaning_tr": "sonraki, takip eden",
+    "tenses": "Present: is subsequent / Past: was subsequent / Future: will be subsequent"
+  },
+  {
+    "id": 395,
+    "level": 4,
+    "pos": "v.",
+    "word": "substitute",
+    "meaning_tr": "yerine koymak, ikame etmek",
+    "tenses": "Present: substitutes / Past: substituted / Future: will substitute"
+  },
+  {
+    "id": 396,
+    "level": 4,
+    "pos": "v.",
+    "word": "sustain",
+    "meaning_tr": "sürdürmek, ayakta tutmak",
+    "tenses": "Present: sustains / Past: sustained / Future: will sustain"
+  },
+  {
+    "id": 397,
+    "level": 4,
+    "pos": "adj.",
+    "word": "sustainable",
+    "meaning_tr": "sürdürülebilir",
+    "tenses": "Present: is sustainable / Past: was sustainable / Future: will be sustainable"
+  },
+  {
+    "id": 398,
+    "level": 4,
+    "pos": "n.",
+    "word": "threshold",
+    "meaning_tr": "eşik, sınır değer",
+    "tenses": "Present: reaches a threshold / Past: reached a threshold / Future: will reach a threshold"
+  },
+  {
+    "id": 399,
+    "level": 4,
+    "pos": "v.",
+    "word": "trigger",
+    "meaning_tr": "tetiklemek, başlatmak",
+    "tenses": "Present: triggers / Past: triggered / Future: will trigger"
+  },
+  {
+    "id": 400,
+    "level": 4,
+    "pos": "adj.",
+    "word": "viable",
+    "meaning_tr": "yaşayabilir, uygulanabilir, geçerli",
+    "tenses": "Present: is viable / Past: was viable / Future: will be viable"
+  },
+  {
+    "id": 401,
+    "level": 5,
+    "pos": "v.",
+    "word": "accommodate",
+    "meaning_tr": "yer açmak, uyum sağlamak, karşılamak",
+    "tenses": "Present: accommodates / Past: accommodated / Future: will accommodate"
+  },
+  {
+    "id": 402,
+    "level": 5,
+    "pos": "v.",
+    "word": "alleviate",
+    "meaning_tr": "hafifletmek, dindirmek",
+    "tenses": "Present: alleviates / Past: alleviated / Future: will alleviate"
+  },
+  {
+    "id": 403,
+    "level": 5,
+    "pos": "adj.",
+    "word": "arbitrary",
+    "meaning_tr": "keyfi, rastgele, gerekçesiz",
+    "tenses": "Present: is arbitrary / Past: was arbitrary / Future: will be arbitrary"
+  },
+  {
+    "id": 404,
+    "level": 5,
+    "pos": "v.",
+    "word": "articulate",
+    "meaning_tr": "net ifade etmek, dile getirmek",
+    "tenses": "Present: articulates / Past: articulated / Future: will articulate"
+  },
+  {
+    "id": 405,
+    "level": 5,
+    "pos": "v.",
+    "word": "bolster",
+    "meaning_tr": "güçlendirmek, desteklemek",
+    "tenses": "Present: bolsters / Past: bolstered / Future: will bolster"
+  },
+  {
+    "id": 406,
+    "level": 5,
+    "pos": "n.",
+    "word": "bottleneck",
+    "meaning_tr": "darboğaz, tıkanıklık noktası",
+    "tenses": "Present: causes a bottleneck / Past: caused a bottleneck / Future: will cause a bottleneck"
+  },
+  {
+    "id": 407,
+    "level": 5,
+    "pos": "adj.",
+    "word": "coherent",
+    "meaning_tr": "tutarlı, anlaşılır, mantıklı",
+    "tenses": "Present: is coherent / Past: was coherent / Future: will be coherent"
+  },
+  {
+    "id": 408,
+    "level": 5,
+    "pos": "v.",
+    "word": "coincide",
+    "meaning_tr": "çakışmak, aynı zamana denk gelmek",
+    "tenses": "Present: coincides / Past: coincided / Future: will coincide"
+  },
+  {
+    "id": 409,
+    "level": 5,
+    "pos": "v.",
+    "word": "commence",
+    "meaning_tr": "başlamak, başlatmak",
+    "tenses": "Present: commences / Past: commenced / Future: will commence"
+  },
+  {
+    "id": 410,
+    "level": 5,
+    "pos": "adj.",
+    "word": "conclusive",
+    "meaning_tr": "kesin, ikna edici, sonuçlandırıcı",
+    "tenses": "Present: is conclusive / Past: was conclusive / Future: will be conclusive"
+  },
+  {
+    "id": 411,
+    "level": 5,
+    "pos": "v.",
+    "word": "consolidate",
+    "meaning_tr": "birleştirmek, sağlamlaştırmak, toplamak",
+    "tenses": "Present: consolidates / Past: consolidated / Future: will consolidate"
+  },
+  {
+    "id": 412,
+    "level": 5,
+    "pos": "v.",
+    "word": "constitute",
+    "meaning_tr": "oluşturmak, teşkil etmek",
+    "tenses": "Present: constitutes / Past: constituted / Future: will constitute"
+  },
+  {
+    "id": 413,
+    "level": 5,
+    "pos": "v.",
+    "word": "contemplate",
+    "meaning_tr": "derin düşünmek, tasarlamak",
+    "tenses": "Present: contemplates / Past: contemplated / Future: will contemplate"
+  },
+  {
+    "id": 414,
+    "level": 5,
+    "pos": "v.",
+    "word": "corroborate",
+    "meaning_tr": "doğrulamak, desteklemek, teyit etmek",
+    "tenses": "Present: corroborates / Past: corroborated / Future: will corroborate"
+  },
+  {
+    "id": 415,
+    "level": 5,
+    "pos": "n.",
+    "word": "countermeasure",
+    "meaning_tr": "karşı önlem, karşı tedbir",
+    "tenses": "Present: is a countermeasure / Past: was a countermeasure / Future: will be a countermeasure"
+  },
+  {
+    "id": 416,
+    "level": 5,
+    "pos": "v.",
+    "word": "culminate",
+    "meaning_tr": "sonuçlanmak, doruğa ulaşmak",
+    "tenses": "Present: culminates / Past: culminated / Future: will culminate"
+  },
+  {
+    "id": 417,
+    "level": 5,
+    "pos": "adj.",
+    "word": "detrimental",
+    "meaning_tr": "zararlı, olumsuz etkili",
+    "tenses": "Present: is detrimental / Past: was detrimental / Future: will be detrimental"
+  },
+  {
+    "id": 418,
+    "level": 5,
+    "pos": "v.",
+    "word": "deviate",
+    "meaning_tr": "sapmak, uzaklaşmak",
+    "tenses": "Present: deviates / Past: deviated / Future: will deviate"
+  },
+  {
+    "id": 419,
+    "level": 5,
+    "pos": "n.",
+    "word": "deviation",
+    "meaning_tr": "sapma, ayrılma",
+    "tenses": "Present: shows deviation / Past: showed deviation / Future: will show deviation"
+  },
+  {
+    "id": 420,
+    "level": 5,
+    "pos": "v.",
+    "word": "deteriorate",
+    "meaning_tr": "kötüleşmek, bozulmak",
+    "tenses": "Present: deteriorates / Past: deteriorated / Future: will deteriorate"
+  },
+  {
+    "id": 421,
+    "level": 5,
+    "pos": "v.",
+    "word": "diminish",
+    "meaning_tr": "azalmak, küçülmek, zayıflatmak",
+    "tenses": "Present: diminishes / Past: diminished / Future: will diminish"
+  },
+  {
+    "id": 422,
+    "level": 5,
+    "pos": "v.",
+    "word": "disclose",
+    "meaning_tr": "açıklamak, ifşa etmek, duyurmak",
+    "tenses": "Present: discloses / Past: disclosed / Future: will disclose"
+  },
+  {
+    "id": 423,
+    "level": 5,
+    "pos": "v.",
+    "word": "dispose",
+    "meaning_tr": "elden çıkarmak, bertaraf etmek, yatkın kılmak",
+    "tenses": "Present: disposes / Past: disposed / Future: will dispose"
+  },
+  {
+    "id": 424,
+    "level": 5,
+    "pos": "v.",
+    "word": "disseminate",
+    "meaning_tr": "yaymak, dağıtmak, duyurmak",
+    "tenses": "Present: disseminates / Past: disseminated / Future: will disseminate"
+  },
+  {
+    "id": 425,
+    "level": 5,
+    "pos": "adj.",
+    "word": "exhaustive",
+    "meaning_tr": "kapsamlı, eksiksiz, her şeyi ele alan",
+    "tenses": "Present: is exhaustive / Past: was exhaustive / Future: will be exhaustive"
+  },
+  {
+    "id": 426,
+    "level": 5,
+    "pos": "v.",
+    "word": "expedite",
+    "meaning_tr": "hızlandırmak, çabuklaştırmak",
+    "tenses": "Present: expedites / Past: expedited / Future: will expedite"
+  },
+  {
+    "id": 427,
+    "level": 5,
+    "pos": "adj.",
+    "word": "explicit",
+    "meaning_tr": "açık, net, örtük olmayan",
+    "tenses": "Present: is explicit / Past: was explicit / Future: will be explicit"
+  },
+  {
+    "id": 428,
+    "level": 5,
+    "pos": "v.",
+    "word": "extrapolate",
+    "meaning_tr": "mevcut veriden genellemek, öngörmek",
+    "tenses": "Present: extrapolates / Past: extrapolated / Future: will extrapolate"
+  },
+  {
+    "id": 429,
+    "level": 5,
+    "pos": "v.",
+    "word": "fabricate",
+    "meaning_tr": "üretmek, imal etmek, uydurmak",
+    "tenses": "Present: fabricates / Past: fabricated / Future: will fabricate"
+  },
+  {
+    "id": 430,
+    "level": 5,
+    "pos": "v.",
+    "word": "facilitate",
+    "meaning_tr": "kolaylaştırmak, mümkün kılmak",
+    "tenses": "Present: facilitates / Past: facilitated / Future: will facilitate"
+  },
+  {
+    "id": 431,
+    "level": 5,
+    "pos": "v.",
+    "word": "forge",
+    "meaning_tr": "inşa etmek, oluşturmak, sahtesini yapmak",
+    "tenses": "Present: forges / Past: forged / Future: will forge"
+  },
+  {
+    "id": 432,
+    "level": 5,
+    "pos": "adj.",
+    "word": "formidable",
+    "meaning_tr": "zorlu, güçlü, göz korkutucu",
+    "tenses": "Present: is formidable / Past: was formidable / Future: will be formidable"
+  },
+  {
+    "id": 433,
+    "level": 5,
+    "pos": "adj.",
+    "word": "futile",
+    "meaning_tr": "nafile, boşuna, sonuçsuz",
+    "tenses": "Present: is futile / Past: was futile / Future: will be futile"
+  },
+  {
+    "id": 434,
+    "level": 5,
+    "pos": "v.",
+    "word": "hamper",
+    "meaning_tr": "engellemek, zorlaştırmak",
+    "tenses": "Present: hampers / Past: hampered / Future: will hamper"
+  },
+  {
+    "id": 435,
+    "level": 5,
+    "pos": "adj.",
+    "word": "imperative",
+    "meaning_tr": "zorunlu, acil, kaçınılmaz",
+    "tenses": "Present: is imperative / Past: was imperative / Future: will be imperative"
+  },
+  {
+    "id": 436,
+    "level": 5,
+    "pos": "adj.",
+    "word": "implicit",
+    "meaning_tr": "örtük, ima edilen, açıkça söylenmemiş",
+    "tenses": "Present: is implicit / Past: was implicit / Future: will be implicit"
+  },
+  {
+    "id": 437,
+    "level": 5,
+    "pos": "v.",
+    "word": "incentivize",
+    "meaning_tr": "teşvik etmek, özendirmek",
+    "tenses": "Present: incentivizes / Past: incentivized / Future: will incentivize"
+  },
+  {
+    "id": 438,
+    "level": 5,
+    "pos": "adj.",
+    "word": "inconclusive",
+    "meaning_tr": "kesin sonuç vermeyen, belirsiz",
+    "tenses": "Present: is inconclusive / Past: was inconclusive / Future: will be inconclusive"
+  },
+  {
+    "id": 439,
+    "level": 5,
+    "pos": "v.",
+    "word": "incur",
+    "meaning_tr": "yol açmak, maruz kalmak, üstlenmek",
+    "tenses": "Present: incurs / Past: incurred / Future: will incur"
+  },
+  {
+    "id": 440,
+    "level": 5,
+    "pos": "adj.",
+    "word": "indispensable",
+    "meaning_tr": "vazgeçilmez, zaruri",
+    "tenses": "Present: is indispensable / Past: was indispensable / Future: will be indispensable"
+  },
+  {
+    "id": 441,
+    "level": 5,
+    "pos": "v.",
+    "word": "induce",
+    "meaning_tr": "yol açmak, sebep olmak, ikna etmek",
+    "tenses": "Present: induces / Past: induced / Future: will induce"
+  },
+  {
+    "id": 442,
+    "level": 5,
+    "pos": "n.",
+    "word": "inertia",
+    "meaning_tr": "atalet, eylemsizlik, hareketsizlik",
+    "tenses": "Present: causes inertia / Past: caused inertia / Future: will cause inertia"
+  },
+  {
+    "id": 443,
+    "level": 5,
+    "pos": "adj.",
+    "word": "intrinsic",
+    "meaning_tr": "özünde var olan, yapısal",
+    "tenses": "Present: is intrinsic / Past: was intrinsic / Future: will be intrinsic"
+  },
+  {
+    "id": 444,
+    "level": 5,
+    "pos": "v.",
+    "word": "jeopardize",
+    "meaning_tr": "tehlikeye atmak, riske sokmak",
+    "tenses": "Present: jeopardizes / Past: jeopardized / Future: will jeopardize"
+  },
+  {
+    "id": 445,
+    "level": 5,
+    "pos": "n.",
+    "word": "leverage",
+    "meaning_tr": "kaldıraç etkisi, avantaj, güç",
+    "tenses": "Present: provides leverage / Past: provided leverage / Future: will provide leverage"
+  },
+  {
+    "id": 446,
+    "level": 5,
+    "pos": "v.",
+    "word": "leverage",
+    "meaning_tr": "avantaj olarak kullanmak, değerlendirmek",
+    "tenses": "Present: leverages / Past: leveraged / Future: will leverage"
+  },
+  {
+    "id": 447,
+    "level": 5,
+    "pos": "adj.",
+    "word": "lucrative",
+    "meaning_tr": "kârlı, kazançlı",
+    "tenses": "Present: is lucrative / Past: was lucrative / Future: will be lucrative"
+  },
+  {
+    "id": 448,
+    "level": 5,
+    "pos": "adj.",
+    "word": "mandatory",
+    "meaning_tr": "zorunlu, mecburi",
+    "tenses": "Present: is mandatory / Past: was mandatory / Future: will be mandatory"
+  },
+  {
+    "id": 449,
+    "level": 5,
+    "pos": "v.",
+    "word": "manifest",
+    "meaning_tr": "ortaya çıkmak, göstermek, belirginleşmek",
+    "tenses": "Present: manifests / Past: manifested / Future: will manifest"
+  },
+  {
+    "id": 450,
+    "level": 5,
+    "pos": "adj.",
+    "word": "marginal",
+    "meaning_tr": "sınırlı, marjinal, küçük",
+    "tenses": "Present: is marginal / Past: was marginal / Future: will be marginal"
+  },
+  {
+    "id": 451,
+    "level": 5,
+    "pos": "v.",
+    "word": "mobilize",
+    "meaning_tr": "harekete geçirmek, seferber etmek",
+    "tenses": "Present: mobilizes / Past: mobilized / Future: will mobilize"
+  },
+  {
+    "id": 452,
+    "level": 5,
+    "pos": "adj.",
+    "word": "mutually",
+    "meaning_tr": "karşılıklı olarak",
+    "tenses": "Present: is mutually / Past: was mutually / Future: will be mutually"
+  },
+  {
+    "id": 453,
+    "level": 5,
+    "pos": "adj.",
+    "word": "noteworthy",
+    "meaning_tr": "dikkate değer, kayda değer",
+    "tenses": "Present: is noteworthy / Past: was noteworthy / Future: will be noteworthy"
+  },
+  {
+    "id": 454,
+    "level": 5,
+    "pos": "adj.",
+    "word": "obsolete",
+    "meaning_tr": "eskimiş, kullanımdan kalkmış",
+    "tenses": "Present: is obsolete / Past: was obsolete / Future: will be obsolete"
+  },
+  {
+    "id": 455,
+    "level": 5,
+    "pos": "adj.",
+    "word": "ongoing",
+    "meaning_tr": "devam eden, süregelen",
+    "tenses": "Present: is ongoing / Past: was ongoing / Future: will be ongoing"
+  },
+  {
+    "id": 456,
+    "level": 5,
+    "pos": "n.",
+    "word": "paradigm",
+    "meaning_tr": "paradigma, model, yaklaşım kalıbı",
+    "tenses": "Present: is a paradigm / Past: was a paradigm / Future: will be a paradigm"
+  },
+  {
+    "id": 457,
+    "level": 5,
+    "pos": "adj.",
+    "word": "paramount",
+    "meaning_tr": "en üstün, en önemli, öncelikli",
+    "tenses": "Present: is paramount / Past: was paramount / Future: will be paramount"
+  },
+  {
+    "id": 458,
+    "level": 5,
+    "pos": "adj.",
+    "word": "pervasive",
+    "meaning_tr": "yaygın, her yere nüfuz eden",
+    "tenses": "Present: is pervasive / Past: was pervasive / Future: will be pervasive"
+  },
+  {
+    "id": 459,
+    "level": 5,
+    "pos": "v.",
+    "word": "perpetuate",
+    "meaning_tr": "sürdürmek, devam ettirmek",
+    "tenses": "Present: perpetuates / Past: perpetuated / Future: will perpetuate"
+  },
+  {
+    "id": 460,
+    "level": 5,
+    "pos": "adj.",
+    "word": "pivotal",
+    "meaning_tr": "kilit, kritik, belirleyici",
+    "tenses": "Present: is pivotal / Past: was pivotal / Future: will be pivotal"
+  },
+  {
+    "id": 461,
+    "level": 5,
+    "pos": "v.",
+    "word": "postulate",
+    "meaning_tr": "ileri sürmek, varsaymak",
+    "tenses": "Present: postulates / Past: postulated / Future: will postulate"
+  },
+  {
+    "id": 462,
+    "level": 5,
+    "pos": "adj.",
+    "word": "pragmatic",
+    "meaning_tr": "pragmatik, gerçekçi, sonuç odaklı",
+    "tenses": "Present: is pragmatic / Past: was pragmatic / Future: will be pragmatic"
+  },
+  {
+    "id": 463,
+    "level": 5,
+    "pos": "v.",
+    "word": "preclude",
+    "meaning_tr": "önlemek, imkansız kılmak, engellemek",
+    "tenses": "Present: precludes / Past: precluded / Future: will preclude"
+  },
+  {
+    "id": 464,
+    "level": 5,
+    "pos": "adj.",
+    "word": "predominant",
+    "meaning_tr": "baskın, ağır basan, yaygın",
+    "tenses": "Present: is predominant / Past: was predominant / Future: will be predominant"
+  },
+  {
+    "id": 465,
+    "level": 5,
+    "pos": "v.",
+    "word": "presume",
+    "meaning_tr": "varsaymak, farz etmek",
+    "tenses": "Present: presumes / Past: presumed / Future: will presume"
+  },
+  {
+    "id": 466,
+    "level": 5,
+    "pos": "adj.",
+    "word": "prevalent",
+    "meaning_tr": "yaygın, hakim, sık görülen",
+    "tenses": "Present: is prevalent / Past: was prevalent / Future: will be prevalent"
+  },
+  {
+    "id": 467,
+    "level": 5,
+    "pos": "v.",
+    "word": "proliferate",
+    "meaning_tr": "hızla çoğalmak, yayılmak",
+    "tenses": "Present: proliferates / Past: proliferated / Future: will proliferate"
+  },
+  {
+    "id": 468,
+    "level": 5,
+    "pos": "adj.",
+    "word": "prolific",
+    "meaning_tr": "üretken, verimli",
+    "tenses": "Present: is prolific / Past: was prolific / Future: will be prolific"
+  },
+  {
+    "id": 469,
+    "level": 5,
+    "pos": "v.",
+    "word": "protract",
+    "meaning_tr": "uzatmak, sürüncemede bırakmak",
+    "tenses": "Present: protracts / Past: protracted / Future: will protract"
+  },
+  {
+    "id": 470,
+    "level": 5,
+    "pos": "adj.",
+    "word": "prudent",
+    "meaning_tr": "tedbirli, ihtiyatlı, sağduyulu",
+    "tenses": "Present: is prudent / Past: was prudent / Future: will be prudent"
+  },
+  {
+    "id": 471,
+    "level": 5,
+    "pos": "n.",
+    "word": "ramification",
+    "meaning_tr": "dolaylı sonuç, yan etki, uzantı",
+    "tenses": "Present: has a ramification / Past: had a ramification / Future: will have a ramification"
+  },
+  {
+    "id": 472,
+    "level": 5,
+    "pos": "v.",
+    "word": "rectify",
+    "meaning_tr": "düzeltmek, gidermek, ıslah etmek",
+    "tenses": "Present: rectifies / Past: rectified / Future: will rectify"
+  },
+  {
+    "id": 473,
+    "level": 5,
+    "pos": "adj.",
+    "word": "redundant",
+    "meaning_tr": "gereksiz, fazla, yedek",
+    "tenses": "Present: is redundant / Past: was redundant / Future: will be redundant"
+  },
+  {
+    "id": 474,
+    "level": 5,
+    "pos": "n.",
+    "word": "redundancy",
+    "meaning_tr": "gereksizlik, yedeklilik",
+    "tenses": "Present: provides redundancy / Past: provided redundancy / Future: will provide redundancy"
+  },
+  {
+    "id": 475,
+    "level": 5,
+    "pos": "v.",
+    "word": "refute",
+    "meaning_tr": "çürütmek, yanlışlamak",
+    "tenses": "Present: refutes / Past: refuted / Future: will refute"
+  },
+  {
+    "id": 476,
+    "level": 5,
+    "pos": "v.",
+    "word": "reiterate",
+    "meaning_tr": "tekrar vurgulamak, yinelemek",
+    "tenses": "Present: reiterates / Past: reiterated / Future: will reiterate"
+  },
+  {
+    "id": 477,
+    "level": 5,
+    "pos": "n.",
+    "word": "repercussion",
+    "meaning_tr": "etki, yankı, olumsuz sonuç",
+    "tenses": "Present: has a repercussion / Past: had a repercussion / Future: will have a repercussion"
+  },
+  {
+    "id": 478,
+    "level": 5,
+    "pos": "adj.",
+    "word": "resilient",
+    "meaning_tr": "dayanıklı, esnek, çabuk toparlanan",
+    "tenses": "Present: is resilient / Past: was resilient / Future: will be resilient"
+  },
+  {
+    "id": 479,
+    "level": 5,
+    "pos": "v.",
+    "word": "scrutinize",
+    "meaning_tr": "titizlikle incelemek, mercek altına almak",
+    "tenses": "Present: scrutinizes / Past: scrutinized / Future: will scrutinize"
+  },
+  {
+    "id": 480,
+    "level": 5,
+    "pos": "adj.",
+    "word": "stringent",
+    "meaning_tr": "çok sıkı, tavizsiz, katı",
+    "tenses": "Present: is stringent / Past: was stringent / Future: will be stringent"
+  },
+  {
+    "id": 481,
+    "level": 5,
+    "pos": "v.",
+    "word": "subordinate",
+    "meaning_tr": "ikincil kılmak, tabi kılmak",
+    "tenses": "Present: subordinates / Past: subordinated / Future: will subordinate"
+  },
+  {
+    "id": 482,
+    "level": 5,
+    "pos": "v.",
+    "word": "substantiate",
+    "meaning_tr": "kanıtlamak, delillendirmek",
+    "tenses": "Present: substantiates / Past: substantiated / Future: will substantiate"
+  },
+  {
+    "id": 483,
+    "level": 5,
+    "pos": "v.",
+    "word": "supersede",
+    "meaning_tr": "yerini almak, geçersiz kılmak",
+    "tenses": "Present: supersedes / Past: superseded / Future: will supersede"
+  },
+  {
+    "id": 484,
+    "level": 5,
+    "pos": "v.",
+    "word": "supplement",
+    "meaning_tr": "tamamlamak, ek destek sağlamak",
+    "tenses": "Present: supplements / Past: supplemented / Future: will supplement"
+  },
+  {
+    "id": 485,
+    "level": 5,
+    "pos": "v.",
+    "word": "suppress",
+    "meaning_tr": "bastırmak, engellemek, önlemek",
+    "tenses": "Present: suppresses / Past: suppressed / Future: will suppress"
+  },
+  {
+    "id": 486,
+    "level": 5,
+    "pos": "adj.",
+    "word": "tangible",
+    "meaning_tr": "somut, elle tutulur, belirgin",
+    "tenses": "Present: is tangible / Past: was tangible / Future: will be tangible"
+  },
+  {
+    "id": 487,
+    "level": 5,
+    "pos": "adj.",
+    "word": "tenuous",
+    "meaning_tr": "zayıf, ince, dayanaksız",
+    "tenses": "Present: is tenuous / Past: was tenuous / Future: will be tenuous"
+  },
+  {
+    "id": 488,
+    "level": 5,
+    "pos": "adj.",
+    "word": "unprecedented",
+    "meaning_tr": "emsalsiz, daha önce görülmemiş",
+    "tenses": "Present: is unprecedented / Past: was unprecedented / Future: will be unprecedented"
+  },
+  {
+    "id": 489,
+    "level": 5,
+    "pos": "v.",
+    "word": "underpin",
+    "meaning_tr": "temel oluşturmak, desteklemek",
+    "tenses": "Present: underpins / Past: underpinned / Future: will underpin"
+  },
+  {
+    "id": 490,
+    "level": 5,
+    "pos": "v.",
+    "word": "undermine",
+    "meaning_tr": "zayıflatmak, altını oymak",
+    "tenses": "Present: undermines / Past: undermined / Future: will undermine"
+  },
+  {
+    "id": 491,
+    "level": 5,
+    "pos": "v.",
+    "word": "unfold",
+    "meaning_tr": "gelişmek, ortaya çıkmak, açığa çıkmak",
+    "tenses": "Present: unfolds / Past: unfolded / Future: will unfold"
+  },
+  {
+    "id": 492,
+    "level": 5,
+    "pos": "v.",
+    "word": "uphold",
+    "meaning_tr": "savunmak, sürdürmek, geçerli kılmak",
+    "tenses": "Present: upholds / Past: upheld / Future: will uphold"
+  },
+  {
+    "id": 493,
+    "level": 5,
+    "pos": "v.",
+    "word": "validate",
+    "meaning_tr": "doğrulamak, geçerliliğini onaylamak",
+    "tenses": "Present: validates / Past: validated / Future: will validate"
+  },
+  {
+    "id": 494,
+    "level": 5,
+    "pos": "n.",
+    "word": "validation",
+    "meaning_tr": "doğrulama, geçerlilik onayı",
+    "tenses": "Present: needs validation / Past: needed validation / Future: will need validation"
+  },
+  {
+    "id": 495,
+    "level": 5,
+    "pos": "adj.",
+    "word": "versatile",
+    "meaning_tr": "çok yönlü, uyumlu, esnek",
+    "tenses": "Present: is versatile / Past: was versatile / Future: will be versatile"
+  },
+  {
+    "id": 496,
+    "level": 5,
+    "pos": "v.",
+    "word": "warrant",
+    "meaning_tr": "gerektirmek, haklı göstermek",
+    "tenses": "Present: warrants / Past: warranted / Future: will warrant"
+  },
+  {
+    "id": 497,
+    "level": 5,
+    "pos": "v.",
+    "word": "withstand",
+    "meaning_tr": "dayanmak, karşı koymak",
+    "tenses": "Present: withstands / Past: withstood / Future: will withstand"
+  },
+  {
+    "id": 498,
+    "level": 5,
+    "pos": "n.",
+    "word": "workaround",
+    "meaning_tr": "geçici çözüm yolu, alternatif yöntem",
+    "tenses": "Present: is a workaround / Past: was a workaround / Future: will be a workaround"
+  },
+  {
+    "id": 499,
+    "level": 5,
+    "pos": "n.",
+    "word": "yield",
+    "meaning_tr": "verim, getiri, ürün",
+    "tenses": "Present: improves yield / Past: improved yield / Future: will improve yield"
+  },
+  {
+    "id": 500,
+    "level": 5,
+    "pos": "v.",
+    "word": "yield",
+    "meaning_tr": "verim sağlamak, üretmek, boyun eğmek",
+    "tenses": "Present: yields / Past: yielded / Future: will yield"
   }
 ]
