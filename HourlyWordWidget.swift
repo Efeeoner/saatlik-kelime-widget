@@ -57,15 +57,22 @@ struct Provider: TimelineProvider {
     }
 
     private func loadWords() -> [WordItem] {
-        let url = Bundle.main.url(forResource: "words", withExtension: "json")
-        guard let resolvedURL = url,
-              let data = try? Data(contentsOf: resolvedURL),
-              let decoded = try? JSONDecoder().decode([WordItem].self, from: data),
-              !decoded.isEmpty else {
-            return fallbackWords
+        let bundles: [Bundle] = [
+            Bundle(for: BundleAnchor.self),
+            .main
+        ]
+        for bundle in bundles {
+            if let url = bundle.url(forResource: "words", withExtension: "json"),
+               let data = try? Data(contentsOf: url),
+               let decoded = try? JSONDecoder().decode([WordItem].self, from: data),
+               !decoded.isEmpty {
+                return decoded
+            }
         }
-        return decoded
+        return fallbackWords
     }
+
+    private final class BundleAnchor {}
 }
 
 struct LockScreenWordView: View {
@@ -91,27 +98,34 @@ struct LockScreenWordView: View {
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text(entry.item.word)
                     .font(.title3.weight(.bold))
+                    .multilineTextAlignment(.leading)
                     .lineLimit(1)
                     .minimumScaleFactor(0.75)
 
                 Text(entry.item.pos)
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
                     .fixedSize(horizontal: true, vertical: false)
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
 
             Text(entry.item.meaning_tr)
                 .font(.subheadline.weight(.medium))
+                .multilineTextAlignment(.leading)
                 .lineLimit(2)
                 .minimumScaleFactor(0.75)
+                .frame(maxWidth: .infinity, alignment: .leading)
 
             Divider()
 
             Text(entry.item.tenses)
                 .font(.caption)
                 .foregroundStyle(.secondary)
+                .multilineTextAlignment(.leading)
                 .lineLimit(family == .systemMedium ? 2 : 3)
                 .minimumScaleFactor(0.7)
+                .frame(maxWidth: .infinity, alignment: .leading)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
     }
@@ -122,11 +136,13 @@ struct LockScreenWordView: View {
                 headerRow
                 Text(entry.item.meaning_tr)
                     .font(.caption.weight(.medium))
+                    .multilineTextAlignment(.leading)
                     .lineLimit(1)
                     .minimumScaleFactor(baseScale)
                 Text(entry.item.tenses)
                     .font(.system(size: 10))
                     .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
                     .lineLimit(1)
                     .minimumScaleFactor(0.65)
             }
@@ -136,11 +152,13 @@ struct LockScreenWordView: View {
                 headerRow
                 Text(entry.item.meaning_tr)
                     .font(.caption.weight(.medium))
+                    .multilineTextAlignment(.leading)
                     .lineLimit(1)
                     .minimumScaleFactor(baseScale)
                 Text(entry.item.tenses)
                     .font(.system(size: 9))
                     .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
             }
@@ -150,27 +168,32 @@ struct LockScreenWordView: View {
                 headerRow
                 Text(entry.item.meaning_tr)
                     .font(.caption)
+                    .multilineTextAlignment(.leading)
                     .lineLimit(2)
                     .minimumScaleFactor(baseScale)
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
     }
 
     private var headerRow: some View {
         HStack(alignment: .firstTextBaseline, spacing: 4) {
             Text(entry.item.word)
                 .font(.headline.weight(.bold))
+                .multilineTextAlignment(.leading)
                 .lineLimit(1)
                 .minimumScaleFactor(0.75)
 
             Text(entry.item.pos)
                 .font(.caption2)
                 .foregroundStyle(.secondary)
+                .multilineTextAlignment(.leading)
                 .lineLimit(1)
                 .minimumScaleFactor(0.75)
                 .fixedSize(horizontal: true, vertical: false)
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
