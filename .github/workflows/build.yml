@@ -17,6 +17,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          rm -rf ProjectSources build
           mkdir -p ProjectSources/HostApp ProjectSources/WordWidget
 
           if [ ! -f words.json ] && [ -f ProjectSources/words.json ]; then
@@ -55,6 +56,9 @@ jobs:
                   DEVELOPMENT_TEAM: ""
                   CODE_SIGN_STYLE: Manual
                   PROVISIONING_PROFILE_SPECIFIER: ""
+                  CODE_SIGN_IDENTITY: ""
+                  CODE_SIGNING_REQUIRED: NO
+                  CODE_SIGNING_ALLOWED: NO
               dependencies:
                 - target: SaatlikKelimeWidget
                   embed: embedAppExtensions
@@ -77,6 +81,9 @@ jobs:
                   DEVELOPMENT_TEAM: ""
                   CODE_SIGN_STYLE: Manual
                   PROVISIONING_PROFILE_SPECIFIER: ""
+                  CODE_SIGN_IDENTITY: ""
+                  CODE_SIGNING_REQUIRED: NO
+                  CODE_SIGNING_ALLOWED: NO
           EOF
 
           cat << 'EOF' > ProjectSources/HostApp/Info.plist
