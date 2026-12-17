@@ -547,7 +547,7 @@ jobs:
                   let now = Date()
                   let calendar = Calendar.current
                   let startOfCurrentHour = calendar.date(from: calendar.dateComponents([.year, .month, .day, .hour], from: now)) ?? now
-                  let dayOfYear = calendar.ordinality(of: .day, in: .year, from: startOfCurrentHour) ?? 1
+                  let dayOfYear = calendar.ordinality(of: .day, in: .year, for: startOfCurrentHour) ?? 1
 
                   var entries: [HourlyWordEntry] = []
                   for hourOffset in 0..<24 {
